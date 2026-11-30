@@ -1,6 +1,6 @@
 # Apple Updates and Release Notes
 
-Source snapshot: 2026-11-18. **98 update/release-note landing pages** fetched from Apple, with **960 unique-within-page topic links**.
+Source snapshot: 2026-11-30. **98 update/release-note landing pages** fetched from Apple, with **960 unique-within-page topic links**.
 
 ## Context
 

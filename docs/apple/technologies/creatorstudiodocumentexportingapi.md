@@ -6,7 +6,7 @@ Load this when a task names **Creator Studio Document Exporting API** or one of 
 
 Apple categories: App Services.
 
-[Apple documentation](https://developer.apple.com/documentation/creatorstudiodocumentexportingapi) · Source checked: 2026-11-18.
+[Apple documentation](https://developer.apple.com/documentation/creatorstudiodocumentexportingapi) · Source checked: 2026-11-30.
 
 Apple’s short description (excerpt):
 

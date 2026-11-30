@@ -104,7 +104,7 @@
       "title": "All Apple Technologies: Accelerate to XPC",
       "kind": "guide",
       "characters": 63122,
-      "hash": "c4af69fd754649d50017ea8cd65cec5468d782acda3f8ec5d83c7e715d65e9e7"
+      "hash": "588463261b27dede8da5909f9926533f8efee0bb0c544ae1c6508611fe1f219b"
     },
     {
       "path": "docs/apple/b-m-section-memory.md",
@@ -174,1127 +174,1127 @@
       "title": "simd",
       "kind": "guide",
       "characters": 4291,
-      "hash": "466f8f704747d80e62036c55a1cae14e7dbf49f16e0d39e56012625e04b12660"
+      "hash": "7c39a1114442ee7acc1731ae49cf139b50b35dfbcccc336166081ef159ce3329"
     },
     {
       "path": "docs/apple/technologies/accessoryaccess.md",
       "title": "Accessory Access",
       "kind": "guide",
       "characters": 2168,
-      "hash": "f385ffa7a4747d6cdb3349161683d31c662cedaa4b690865a984381f18b47cc9"
+      "hash": "a1f2453cac4f9d9498011c68aa3f5c4ad240e94df216bb33e604af56b22c008d"
     },
     {
       "path": "docs/apple/technologies/accessoryliveactivities.md",
       "title": "Accessory Live Activities",
       "kind": "guide",
       "characters": 2500,
-      "hash": "3e056f0b39ed88c7dd563da0d775139cd9e23035a40c0b279dc77998b705ce17"
+      "hash": "3dce6006673e66915cedb3d5097279274038abf7ac16827b7bed57cb395b489e"
     },
     {
       "path": "docs/apple/technologies/accessorynotifications.md",
       "title": "Accessory Notifications",
       "kind": "guide",
       "characters": 3015,
-      "hash": "0615f394da1bc029bb0471c734999b5931ef309cd618cc4e6b7193f7d70eb1df"
+      "hash": "074ae56d0bec7a21926fdf70dbe5e4f70d49148630a3692d6ca13777c8b7de36"
     },
     {
       "path": "docs/apple/technologies/accessorytransportextension.md",
       "title": "Accessory Transport Extension",
       "kind": "guide",
       "characters": 4548,
-      "hash": "8d6387bd87805c702ce85b534f89680a6d0966551cd3df9c227f513985f1fc29"
+      "hash": "bd70a46f2d1aff054e1667ccaba7db69f9341ec292d7de45235ba36bbce544dc"
     },
     {
       "path": "docs/apple/technologies/accountdatatransfer.md",
       "title": "Account Data Transfer",
       "kind": "guide",
       "characters": 3330,
-      "hash": "06142860eb10158615f43b1bbda09f4692ad94626bc70cab55071c93dd08f7be"
+      "hash": "562f0be437501204dfff4ef7b0a9ea0fe304f86f2a74c307cd31a7cda525f331"
     },
     {
       "path": "docs/apple/technologies/accountorganizationaldatasharing.md",
       "title": "Account & Organizational Data Sharing",
       "kind": "guide",
       "characters": 2719,
-      "hash": "3f5a3dadd99c1e9125911c0b2d074892b72cc1659359a62e6a4d958099527711"
+      "hash": "e50430912e9e909e66c99069c5ad4fdacb13a2a69bf5ad5fc0fde5faf33ec09a"
     },
     {
       "path": "docs/apple/technologies/accounts.md",
       "title": "Accounts",
       "kind": "guide",
       "characters": 2421,
-      "hash": "489171b203444985bf852bb9ffcd782f4b112bfea0d8b280df04c66c77230f4f"
+      "hash": "cecf69c3910c9e16af175249394dae8b9baf013607de8cf3947d25807680d4d8"
     },
     {
       "path": "docs/apple/technologies/adattributionkit.md",
       "title": "AdAttributionKit",
       "kind": "guide",
       "characters": 4350,
-      "hash": "1f338edc3a3b57018f1c5568ac1249ac61cba09308e69575020555c122cb20f0"
+      "hash": "50e590ecf05e07a8564083ffc6cdcbcb3f97b1015e0b79f9676c310fae534afa"
     },
     {
       "path": "docs/apple/technologies/addressbook.md",
       "title": "Address Book",
       "kind": "guide",
       "characters": 3349,
-      "hash": "91a87943599d7eab8855fc444cfa7c82c9ecc7b882ba20a977c25818c1c56ccc"
+      "hash": "bf93b4bdb9122586d90ab6cf3e0d61094b30bfe74f742db7710ae58069689404"
     },
     {
       "path": "docs/apple/technologies/addressbookui.md",
       "title": "Address Book UI",
       "kind": "guide",
       "characters": 2235,
-      "hash": "7784667a8131c9f0d77ea3617307ed7122d446d701071be2bbd4073e27aa1bbc"
+      "hash": "e459616450a087903bf7e9cfacea1b06aa9a1758c4b21cdf6318ff62be36c71e"
     },
     {
       "path": "docs/apple/technologies/adservices.md",
       "title": "AdServices",
       "kind": "guide",
       "characters": 2084,
-      "hash": "5eef89bd0455bbd5274bc7800238435e0a17e4a3a31a6aec2427d391f20a5d75"
+      "hash": "7135714fc19f994bbe7869b01406c7aaabbebae3f9a2e07fb6a150676582e476"
     },
     {
       "path": "docs/apple/technologies/adsupport.md",
       "title": "AdSupport",
       "kind": "guide",
       "characters": 1644,
-      "hash": "8cf2f7312df7258a898f3d3cca524dcd0525dd29a117766f3fd6b57e6e46591d"
+      "hash": "b4727b6228269f2778b825967537f9d03829d7833d17431b8660f7743da75cc7"
     },
     {
       "path": "docs/apple/technologies/advancedcommerceapi.md",
       "title": "Advanced Commerce API",
       "kind": "guide",
       "characters": 12523,
-      "hash": "a0be77bf7a4e75f9a7d9b9fda0865a3c2782e2881f97ef8caf56fcac7323504a"
+      "hash": "573decd273cd373cb5d456e18d264020f25b7d6b03209fdb751985f5ccdd4b6c"
     },
     {
       "path": "docs/apple/technologies/alarmkit.md",
       "title": "AlarmKit",
       "kind": "guide",
       "characters": 2268,
-      "hash": "d3bc0c6b8083663b8cf7ca1650c28a5a24330cf242e2f55e8833927c3978cb1a"
+      "hash": "ae65b94c1a727ae63b939a175929249cc8ac2cf2a59d474ad10dbe0702c154d2"
     },
     {
       "path": "docs/apple/technologies/analytics-reports.md",
       "title": "Analytics Reports",
       "kind": "guide",
       "characters": 18241,
-      "hash": "37b5af3c8ea4379b41ee37ded6866469ebfc07a793e3eacb64c89707b0bce074"
+      "hash": "2223ea754874e3b08f3e8a9b1d8182452df0bfdf049835543299e7b2ee073bf3"
     },
     {
       "path": "docs/apple/technologies/appdatatransfer.md",
       "title": "App Data Transfer",
       "kind": "guide",
       "characters": 3204,
-      "hash": "92dbaa135764bae7e27dd0e6a101abf28c5acf05712338414a65ba4f8f967f02"
+      "hash": "07dd66acfa40454ff34fc492897cb009730602f51785b4fefb8b65322424df26"
     },
     {
       "path": "docs/apple/technologies/appintentstesting.md",
       "title": "App Intents Testing",
       "kind": "guide",
       "characters": 4856,
-      "hash": "ef5fb2a9233509b17b23b12e3a52a892a45a20ca658ff442f40f36b7c5e6c294"
+      "hash": "bc7305315dd5bfbee8ad2fe19133518014dd54d895d30192394af34400750373"
     },
     {
       "path": "docs/apple/technologies/appkit.md",
       "title": "AppKit",
       "kind": "guide",
       "characters": 5024,
-      "hash": "73a73487ae7ce65b1e21d3bf8ef08d038accf26d7cbefc17e5b52c8a478ec030"
+      "hash": "ff4f8b5f31c542345932f9381cf56d6f4f62c93501a5fa0ac812adb4a68efbc3"
     },
     {
       "path": "docs/apple/technologies/apple_ads.md",
       "title": "Apple Ads",
       "kind": "guide",
       "characters": 4127,
-      "hash": "842e9b606143c44a3f9f0b4fc06d6ba6e58dd2e8947466c0dd1867cad80540a7"
+      "hash": "d4b13ba409ad9c48474eb3c904fa3b29a3e03ade9288251d489464b348f91b5c"
     },
     {
       "path": "docs/apple/technologies/apple-ads-platform-api.md",
       "title": "Apple Ads Platform API",
       "kind": "guide",
       "characters": 10064,
-      "hash": "26160d6cf128820080fe730870d4023c6ffe29f5acfc6df19976104bfe74b170"
+      "hash": "2b844b13461cc82d30999313558834c49ced32817adfd72197f6afe3d3a2b671"
     },
     {
       "path": "docs/apple/technologies/apple-school-and-business-manager-api.md",
       "title": "Apple School Manager and Apple Business APIs",
       "kind": "guide",
       "characters": 2208,
-      "hash": "e4c9fa3f517d5375ab1cb28b4bf1deb0cd3a7c7d5a8e09fdefddbe8f3b292770"
+      "hash": "2e60cde98a0ccba0ff05a38889b92eef54e8e5bf499bf8d961ca41cc9e888c6c"
     },
     {
       "path": "docs/apple/technologies/apple-silicon.md",
       "title": "Apple silicon",
       "kind": "guide",
       "characters": 4106,
-      "hash": "4d54f4c8aa7458afca9e7d4dd6405cb7db5ea90473c69aa150b20bd8da15f06f"
+      "hash": "d4bd42ef131c946d1a4b6a34f3482507936ce93cdbd502ba7337bb3d46c732fc"
     },
     {
       "path": "docs/apple/technologies/applearchive.md",
       "title": "Apple Archive",
       "kind": "guide",
       "characters": 3934,
-      "hash": "39f721b6e8d30561fcff310c8e072804b22e705003b6884e47f730b9ba906e6f"
+      "hash": "cebfa9a86ee1266582546a419c8df29eb87bed6846b062fd8802f8a4a9acb97d"
     },
     {
       "path": "docs/apple/technologies/applemapsserverapi.md",
       "title": "Apple Maps Server API",
       "kind": "guide",
       "characters": 4352,
-      "hash": "0640514ede8ceffa943cd56c0438c8ea0bb61e68b91c17312703e7f7c96e68c0"
+      "hash": "fc82b1fae5783296daf590e1e7a815dac272d459e9bd067a97acb33768062010"
     },
     {
       "path": "docs/apple/technologies/applemusicapi.md",
       "title": "Apple Music API",
       "kind": "guide",
       "characters": 6538,
-      "hash": "a2c3a99163cde79e7029dcd8832776060639ab0d6386e4b7d0b2953d778c8a0c"
+      "hash": "f505e02e8f3f7f7b9b831d743ebcadf4244f2072f6dfd5c85f8fcd1cbadb33e8"
     },
     {
       "path": "docs/apple/technologies/applemusicfeed.md",
       "title": "Apple Music Feed",
       "kind": "guide",
       "characters": 2257,
-      "hash": "5fa531237bc1f340ff540f423f6d573c370ed3ea5250e6a508e4ef400855a2a8"
+      "hash": "3fdcce156a17699882b1bd870e1ebc3ff454ade621682b9365db873e8eb01e6c"
     },
     {
       "path": "docs/apple/technologies/applenews.md",
       "title": "Apple News",
       "kind": "guide",
       "characters": 2039,
-      "hash": "fce67e74dd244c821cd73b854b7f8443bb7937a29e4884d861e19b7b9aa93c82"
+      "hash": "1fd6139fa4ab5388da7222e7d89336d9ed9463e356eb2161e08c4346657c6701"
     },
     {
       "path": "docs/apple/technologies/applepaymerchanttokenusageinformation.md",
       "title": "Apple Pay Merchant Token Usage Information API",
       "kind": "guide",
       "characters": 2756,
-      "hash": "70fd8e5495503b4ee14ac03398a69492469a381422b6a9638111187044e420af"
+      "hash": "47f8bf8136102f357aaca02b9529ea171cc9cb3d57b6727392a632cf70876c8e"
     },
     {
       "path": "docs/apple/technologies/applepayontheweb.md",
       "title": "Apple Pay on the Web",
       "kind": "guide",
       "characters": 3786,
-      "hash": "933530ec166c47d64882af8f9554a46c96945db27807e00e9243d76e98ddd6b3"
+      "hash": "cfad21731d1f3a06af7323d0e61b2289e0206cc1e2d5ee815828c603d4576d0f"
     },
     {
       "path": "docs/apple/technologies/applepaywebmerchantregistrationapi.md",
       "title": "Apple Pay Web Merchant Registration API",
       "kind": "guide",
       "characters": 2767,
-      "hash": "6165621548c173b3a8639e64a922c3f10dc816e5b63eb2acd9b90878897f04d2"
+      "hash": "cdc151bc79678431cf47c205b7693c53e13a8747be1a9de514e68d0f32ae6160"
     },
     {
       "path": "docs/apple/technologies/applepencil.md",
       "title": "Apple Pencil",
       "kind": "guide",
       "characters": 3601,
-      "hash": "882a44f7e0d5808976b22c12249182299a8d6e32ad1b0f9253341267bc62ea1d"
+      "hash": "9a32b9725caa730b5c048b519e46cca7ec4cf887b8a4cf3d986132fd7a139d26"
     },
     {
       "path": "docs/apple/technologies/appletvfeed.md",
       "title": "Apple TV Feed",
       "kind": "guide",
       "characters": 2171,
-      "hash": "4c73abfb6aaaafc235541d48c911d8f2945fb610da8e03b3159765464411e76f"
+      "hash": "5b7850a1c7a449956c119604f90c0283876e0995335ca0dfe1a959fd0759cceb"
     },
     {
       "path": "docs/apple/technologies/applicationservices.md",
       "title": "Application Services",
       "kind": "guide",
       "characters": 4927,
-      "hash": "5322b99ce62c0492265e9a0298ac65c2bf1661526f77f3038cb9245fa966253d"
+      "hash": "b70e7f4576446196f0ef9821bb97b534790289d8e5cc84a6137f6b80bf0e9446"
     },
     {
       "path": "docs/apple/technologies/applicensedeliverysdk.md",
       "title": "App License Delivery SDK",
       "kind": "guide",
       "characters": 2337,
-      "hash": "43ca7684dc715b952f002ca78e6f7816e484d05a61dc4b4ffafbb01e2e0e4f65"
+      "hash": "ca1fc7f3e39c75e9cc24d41fd02b7ff863d9badecd0b58cc804128cd3780902d"
     },
     {
       "path": "docs/apple/technologies/appmigrationkit.md",
       "title": "AppMigrationKit",
       "kind": "guide",
       "characters": 2450,
-      "hash": "5ca0e22b4f77f1a49eb4544f220a9422ac7500118c5aeb8586483bd01f29933b"
+      "hash": "c59be7b89dfb1f27dfd554345679ae9df319b4bb5f211578e700dd3a7020be97"
     },
     {
       "path": "docs/apple/technologies/appstoreconnectapi.md",
       "title": "App Store Connect API",
       "kind": "guide",
       "characters": 4692,
-      "hash": "9e28bd468296d9ebf6002d6b058d59429ba1c4bb7e742f10ff27844dd370e876"
+      "hash": "b234a08def0777a5cc23d9a34be3534248031768550828a88c92856f4198a01b"
     },
     {
       "path": "docs/apple/technologies/appstorereceipts.md",
       "title": "App Store Receipts",
       "kind": "guide",
       "characters": 2314,
-      "hash": "a4dbf4a1ab9f255182b32b94a9d42307272110ac24df60940cc64a345f596128"
+      "hash": "4c72fa19c75b6e882ebb189a4f578f97c5b2c0cc5297b43e1bdddeec083fac23"
     },
     {
       "path": "docs/apple/technologies/appstoreservernotifications.md",
       "title": "App Store Server Notifications",
       "kind": "guide",
       "characters": 3174,
-      "hash": "249b0b4d28d2cbbf4b5b3a3693b95c573e705cddec262a753a5a48762928372f"
+      "hash": "97ce7c19a07992c0e22098f4f1cf2baac53946f87900a9a6d11b69ffcdcec573"
     },
     {
       "path": "docs/apple/technologies/apptrackingtransparency.md",
       "title": "App Tracking Transparency",
       "kind": "guide",
       "characters": 2947,
-      "hash": "dfe02bf4fbd544267b6923d465aec6d63a7d9e475dacf253cc86859178240573"
+      "hash": "276b7e22785215b24795e6b0adc8cd51c01fca3fb5c7dffe7b9e35f290adf06c"
     },
     {
       "path": "docs/apple/technologies/assetslibrary.md",
       "title": "Assets Library",
       "kind": "guide",
       "characters": 1832,
-      "hash": "e5933866ac7e1bb52728b1694a6f200bf82a9da28b538fb0e86c7728dac215d0"
+      "hash": "41854b405872ec689ac80b70dd3b592090ca891868a97b01360b6465484534e0"
     },
     {
       "path": "docs/apple/technologies/assignables.md",
       "title": "Assignables",
       "kind": "guide",
       "characters": 4043,
-      "hash": "c12922e8d6af03e3a4f5b83c171a4f3db705ae95c1f28e9d6ef91d4e9e47c1ba"
+      "hash": "d6f683984b69c230ddecdb9873b5d5d61d2af4c215b08b7e81c84bc3f570319c"
     },
     {
       "path": "docs/apple/technologies/audioaccessorykit.md",
       "title": "AudioAccessoryKit",
       "kind": "guide",
       "characters": 2739,
-      "hash": "c7e01d7555e616a1bd48ff6ebec33b8b031ae4772ff6309cc26332ca17715bfa"
+      "hash": "647428d466e7ef77fcd324c3e8bbce16763d0566fefe14415bad36d288339163"
     },
     {
       "path": "docs/apple/technologies/audiodriverkit.md",
       "title": "AudioDriverKit",
       "kind": "guide",
       "characters": 3837,
-      "hash": "bdb4caaaba5705f1319f979d4908f10aab67e477edb6202d69847af208aac7e2"
+      "hash": "16962a574f1123fed7d5b593d36476dc4dc90228e52041bbea66500280a1a261"
     },
     {
       "path": "docs/apple/technologies/audiotoolbox.md",
       "title": "Audio Toolbox",
       "kind": "guide",
       "characters": 14615,
-      "hash": "4399ce75e3d5f8efe97f095765bcc0d0b042f0092a72bebe0a8545e9bb9bb23e"
+      "hash": "6fc81b164f72dce3258e528fcffc0ecc29798d428c538da7bca29324757fac95"
     },
     {
       "path": "docs/apple/technologies/audiounit.md",
       "title": "Audio Unit",
       "kind": "guide",
       "characters": 1809,
-      "hash": "3eba895e0de703df542a1951da55a592f23e6b32849c123cf8c83ce14c50aa63"
+      "hash": "02dace1fca81264dae44c57c13daaf383bd895647f83726efdbd507574feeab8"
     },
     {
       "path": "docs/apple/technologies/automateddeviceenrollment.md",
       "title": "Automated Device Enrollment",
       "kind": "guide",
       "characters": 1948,
-      "hash": "b84fe648f60a1de803a55c36ec90158d13efe3718d8f0944f45eeb062175444f"
+      "hash": "705b5e9fd638b1aefb287888d9ba81bfb0b4309e055b1462c21526e3aa9f8a9f"
     },
     {
       "path": "docs/apple/technologies/automaticassessmentconfiguration.md",
       "title": "Automatic Assessment Configuration",
       "kind": "guide",
       "characters": 3545,
-      "hash": "5dbaf546d93bd9b5a6ecf647224eb6afb0e39cc090a50be93532fd2d38b2c82d"
+      "hash": "4e6f9b2c29c56ed393217c5cbcc5d25556b7bd564b248781e7e3eb54369ef575"
     },
     {
       "path": "docs/apple/technologies/automaticsigninapi.md",
       "title": "Automatic Sign-In API",
       "kind": "guide",
       "characters": 2283,
-      "hash": "8ab2b78cc66aa2372094e6a2126b4277bb5c7d51a579efb2f3f69182a7f63b17"
+      "hash": "cb7b42180ba30457495c93363dd1f22f4fd441f9c4f0484eb06c83ed7b169829"
     },
     {
       "path": "docs/apple/technologies/automator.md",
       "title": "Automator",
       "kind": "guide",
       "characters": 2639,
-      "hash": "2149ecd7d4146c0a39c52928c55d6d9ef920b16a4c349a43bb228d957caf4907"
+      "hash": "80e17b33380403a1c8124ce4f75889b446c344d37db044a2541c9ae7494de6f9"
     },
     {
       "path": "docs/apple/technologies/avfaudio.md",
       "title": "AVFAudio",
       "kind": "guide",
       "characters": 4353,
-      "hash": "a9d29ac6e89822510fbc231c8d6a553a05eea1e6be190d0bf996dd2096d83631"
+      "hash": "a396a9c7aa7fa75c1e70d0e4c9629087ac035e351c6e01334c8a8179f844640d"
     },
     {
       "path": "docs/apple/technologies/avrouting.md",
       "title": "AVRouting",
       "kind": "guide",
       "characters": 2253,
-      "hash": "76048fdb641c028516ce38d0068e77430127fa5351af2604ce9b3e57d9dd4e90"
+      "hash": "b4f617eaae193903eadb68c773b6202eca982b428b55c22d84c7d7dab40ab04e"
     },
     {
       "path": "docs/apple/technologies/avsystemrouting.md",
       "title": "AVSystemRouting",
       "kind": "guide",
       "characters": 3338,
-      "hash": "ad209b362e232f4bbee002336dd81661da847f6efa8505b2cf7608c384998f50"
+      "hash": "953a213104f748cc0aab6ff5788aedae1af1645cc13183c675ff56ca8daf4317"
     },
     {
       "path": "docs/apple/technologies/backgroundassets.md",
       "title": "Background Assets",
       "kind": "guide",
       "characters": 5181,
-      "hash": "d15373f454b6bd1cb24dfbda60759918d7857055c52e9b04796fdeaf082084c0"
+      "hash": "4a264278028f94798bca644c5a049875b0e85f0074336b10256e2c391ae2aa4b"
     },
     {
       "path": "docs/apple/technologies/blockstoragedevicedriverkit.md",
       "title": "BlockStorageDeviceDriverKit",
       "kind": "guide",
       "characters": 2023,
-      "hash": "dfd8075afc6094df0d54738d1e9e9b928bbdc2a54f0fcdc4fd3f88d65c296c7c"
+      "hash": "362dbbe422ba5e39e20889ab86a25fe169a80cc01e0d7e5903c2181a90baa833"
     },
     {
       "path": "docs/apple/technologies/browserenginecore.md",
       "title": "BrowserEngineCore",
       "kind": "guide",
       "characters": 2322,
-      "hash": "38f1cad75c83096ea1355d2a28f2cbd29f1809bee5e23d4fddd827049361590c"
+      "hash": "2267ea5c08e6ccdf1e63e408944204ab2586295b99c00900d0e10114b1597588"
     },
     {
       "path": "docs/apple/technologies/browserenginekit.md",
       "title": "BrowserEngineKit",
       "kind": "guide",
       "characters": 5804,
-      "hash": "3ca873f3e5ac4e40ea61681c39fc1803da801ff98cd8fbdd6014c6a580db5cc1"
+      "hash": "93d2e077aff7c7488bd88a79c6731f42fa06382f35e77fe050de820966f49459"
     },
     {
       "path": "docs/apple/technologies/browserkit.md",
       "title": "BrowserKit",
       "kind": "guide",
       "characters": 3326,
-      "hash": "d4913e666e6a1068c084f2284df3eb1b7162b35e9ed500f71da4880f96b7a5fb"
+      "hash": "7738c7f27ee86ac2fcbad69358c24d9e941abf9a43a03e18431d38802092f83f"
     },
     {
       "path": "docs/apple/technologies/bundleresources.md",
       "title": "Bundle Resources",
       "kind": "guide",
       "characters": 2195,
-      "hash": "4f47b3fb7e3b1a62abe0792202b7fbbf1774d71cc74a1fc31c445653daaa3f3b"
+      "hash": "1131b4b25fc7d982e4437c890fcd0bca2711b142e756a68dd304eb38c92493a5"
     },
     {
       "path": "docs/apple/technologies/callkit.md",
       "title": "CallKit",
       "kind": "guide",
       "characters": 5046,
-      "hash": "3e5152ae531d0104793018289b3d207341dac011910582ff8b10594728809c1c"
+      "hash": "3b457c129ec421ee6712b6aabdf45783d90114b5d1b00d07a812b97691031547"
     },
     {
       "path": "docs/apple/technologies/carekit.md",
       "title": "CareKit",
       "kind": "guide",
       "characters": 1393,
-      "hash": "aa1fbd32d8f9e7fa0c61b1288420eba4a3488153fa6ec135d09aec50070e49a1"
+      "hash": "0201228ba96c0e70ae70eff08812beffe3a99dd762687b2f62214289a3d77e4f"
     },
     {
       "path": "docs/apple/technologies/carkey.md",
       "title": "CarKey",
       "kind": "guide",
       "characters": 2696,
-      "hash": "511a4b1fa3267b3988c842488e9bcd5db9307e29297d9cca3ae113323c46c2b4"
+      "hash": "7a35e59c9eb152b0b872718aa13a43882bcd547e765659fab3b40d3dbe1367ea"
     },
     {
       "path": "docs/apple/technologies/carplay.md",
       "title": "CarPlay",
       "kind": "guide",
       "characters": 4912,
-      "hash": "ae696f422439a2a4677a8799bd87539980c4f7447b55bcd09e5b634cfdbc1ba9"
+      "hash": "6bfd2e03b83b17e7dd4b637834ce3d4f9080f5e2d265ca483f0e857725b32c94"
     },
     {
       "path": "docs/apple/technologies/cfnetwork.md",
       "title": "CFNetwork",
       "kind": "guide",
       "characters": 29469,
-      "hash": "9258d4b1c8ca86b5e046e40a271504ea3eee1d6eb56e8ab96a3797e14813d540"
+      "hash": "b29e09c87e857d92abba4f594f33a4df1d93ab59dbba0b71dde448adfc7ad124"
     },
     {
       "path": "docs/apple/technologies/cinematic.md",
       "title": "Cinematic",
       "kind": "guide",
       "characters": 4498,
-      "hash": "e2cd7f983f31045c5a9fd5b8e68a6cc66dc3dde6abfe0f63138804264429f984"
+      "hash": "b4e7b10a7274c370e86e4f2964b6aeb7369fb97f43c6e7d8552d8b49a1fa581e"
     },
     {
       "path": "docs/apple/technologies/cktooljs.md",
       "title": "CKTool JS",
       "kind": "guide",
       "characters": 3076,
-      "hash": "cacdb7752f3288d2ace0fcd662a900dc721dff397b2de88bd6ad9c9747deef07"
+      "hash": "a576df0164eccd9419b1e36eddb1a858792cfcc42a206a11ac4f15b0ffc8a87c"
     },
     {
       "path": "docs/apple/technologies/classkit.md",
       "title": "ClassKit",
       "kind": "guide",
       "characters": 3570,
-      "hash": "98b2799aa213427695e45208b575410e8defebac6397f087f43f399e7e617832"
+      "hash": "ea744a6aac492e7c53b1b75c4669000b8d71394989170cb5f17f27e696fe3c47"
     },
     {
       "path": "docs/apple/technologies/classkitcatalogapi.md",
       "title": "ClassKit Catalog API",
       "kind": "guide",
       "characters": 3103,
-      "hash": "6664fef77664f985ddcc0237029e698289bde4640c2246cf7bd8e818f8cd20f7"
+      "hash": "82708f103485e72903662a104e1fd3c8ba968fe5aabb23d6214a5e4c293cd0f8"
     },
     {
       "path": "docs/apple/technologies/classkitui.md",
       "title": "ClassKit UI",
       "kind": "guide",
       "characters": 1937,
-      "hash": "a3fc104ec479751e42e05d17d8a8567a0597cd898b74c781b947b48fb5fbd8af"
+      "hash": "0227c7f4bf339cd84bee3f87bcf502ecde3c804e5dc41397aaa46bb888fd620a"
     },
     {
       "path": "docs/apple/technologies/clockkit.md",
       "title": "ClockKit",
       "kind": "guide",
       "characters": 2350,
-      "hash": "e3156634136790dcc311ca4d0e9bf53993570541572025417589679afacf8726"
+      "hash": "4fe2e219d17a9bba6a1777662f4d40c7c2d833100b79e6549594195a82c3ff17"
     },
     {
       "path": "docs/apple/technologies/cloudkitjs.md",
       "title": "CloudKit JS",
       "kind": "guide",
       "characters": 3639,
-      "hash": "9d0bc645e69da08de6f31cd7bc0423a956cb22a7eb35ed45840bb7afdd4e16cb"
+      "hash": "9a0afd6b81e62d52eb803f618e7f56659602fa5ef98b3afa712f6daec5f9af41"
     },
     {
       "path": "docs/apple/technologies/collaboration.md",
       "title": "Collaboration",
       "kind": "guide",
       "characters": 1986,
-      "hash": "02c01ef28b50e98c796a3330f48d3860089eee83b7fbda60a329b9dd41d5c84a"
+      "hash": "98080c6c2a9184ac0c31f6a3f3ed7620b9e5d73ac943da16d187a45f4f3eac0f"
     },
     {
       "path": "docs/apple/technologies/colorsync.md",
       "title": "ColorSync",
       "kind": "guide",
       "characters": 2451,
-      "hash": "682a3a5a640dba7f973a5f5306f11e2689637174aa598287012f0fcc5090c9f0"
+      "hash": "0f6b634f134d19105542d177e2052db24b0a9121041231498caefd722ebf037f"
     },
     {
       "path": "docs/apple/technologies/compositorservices.md",
       "title": "Compositor Services",
       "kind": "guide",
       "characters": 3465,
-      "hash": "50495eea438466a428c49350dc41702519602f1652995fd29a6e33aef5c73b5a"
+      "hash": "e82423a3ec58274589d03d3d72d0913545917dab72d0d92416dd26444c4ea5a7"
     },
     {
       "path": "docs/apple/technologies/compression.md",
       "title": "Compression",
       "kind": "guide",
       "characters": 4237,
-      "hash": "95b2a57f6716affc38e2691b9fe858d1b4fb99e46501c5ad8190d1b756d22572"
+      "hash": "6fb4dcbd8000378746cf274159fc498a120b500eb3dd9ee6dc33cbf934fdcd88"
     },
     {
       "path": "docs/apple/technologies/computegraph.md",
       "title": "Compute Graph",
       "kind": "guide",
       "characters": 6419,
-      "hash": "d58f6e06759f5afc3a0942328988045065dacc97d484228c025dfc3a17d9e2fa"
+      "hash": "f963074fbf0ade6117274eece0bfb709531d761c19377c9242d79131988c16d4"
     },
     {
       "path": "docs/apple/technologies/contactprovider.md",
       "title": "ContactProvider",
       "kind": "guide",
       "characters": 2765,
-      "hash": "b473a6f47cb57a5571b9c4885f12fa6a0c1f026c4dcbe4515bc2c2fdee3b1784"
+      "hash": "19889b47a73053f19dd2115a09370d92ba909ad416deba5fe02ce5f8a35c0566"
     },
     {
       "path": "docs/apple/technologies/contactsui.md",
       "title": "Contacts UI",
       "kind": "guide",
       "characters": 2047,
-      "hash": "cfa274ac7bd8567a5188aeca42311f6bb86ab6c1911d82a707644e285f491ac6"
+      "hash": "8f54520f5c53bd2b2fb839405372cb149ba5497d2cb9f26579aa31fe9d682dd4"
     },
     {
       "path": "docs/apple/technologies/coreaudio.md",
       "title": "Core Audio",
       "kind": "guide",
       "characters": 4829,
-      "hash": "3a895e34334632dcfe4932a49b22675c6f4c80b93f9ff8b5a2fa63f8807e87fd"
+      "hash": "5c02a5513845846fc00a4bf578262b06cbf59afd18a412d6fa2f9a3786c0cc5b"
     },
     {
       "path": "docs/apple/technologies/coreaudiokit.md",
       "title": "CoreAudioKit",
       "kind": "guide",
       "characters": 3606,
-      "hash": "7cc6e89f8894dc44b9ff3c2807e30fa637a0dd36fd3efa7c0176663b3692691d"
+      "hash": "0bec6f2f1f1e61a0846ad395e817eb867845b44aa6fb0071092dd6a982ba3d34"
     },
     {
       "path": "docs/apple/technologies/coreaudiotypes.md",
       "title": "Core Audio Types",
       "kind": "guide",
       "characters": 5883,
-      "hash": "8dd7b6ff90d5f547d429908cc25b079eb9d9d3b3e438796f795b2cdb8257bbe0"
+      "hash": "0fd9ad2931c9a3283f22252aafc598cbc45dfafb78de15fe19b145fa09966521"
     },
     {
       "path": "docs/apple/technologies/corefoundation.md",
       "title": "Core Foundation",
       "kind": "guide",
       "characters": 8498,
-      "hash": "6dba6cc415cced0ceb3b906c800c01c9bd48d7e34d5b1c71869ffe552413d206"
+      "hash": "83f9739fb85eacb68a2c7a5983d79313a845a0c2083f9c0ecece7e06541679cd"
     },
     {
       "path": "docs/apple/technologies/coregraphics.md",
       "title": "Core Graphics",
       "kind": "guide",
       "characters": 5661,
-      "hash": "874b066a8523f79a31a9d6d31af16b65dc97ef1c6abadae170cb776defeb7e7b"
+      "hash": "2897707c289d273bb4e164c995313e81cb44365027b9b60091ffebc2e77490fe"
     },
     {
       "path": "docs/apple/technologies/corehid.md",
       "title": "Core HID",
       "kind": "guide",
       "characters": 3313,
-      "hash": "015ed05dc1773bd4c57fbd7b98ebd4d401d4cf8fe08631fe85b8cecbb004386b"
+      "hash": "51316d776eb1a0d921d12cc97add979f0070450e322e38b96a74e27fcc4559ee"
     },
     {
       "path": "docs/apple/technologies/coreimage.md",
       "title": "Core Image",
       "kind": "guide",
       "characters": 8392,
-      "hash": "418c93187cc4620793fb01a82f520faf360d9e97321a4b4924cf6d5d950cbc1f"
+      "hash": "3103411181c1bd6e81d6a06e662e82f429d545e045d12c328ac3a3745d6124b9"
     },
     {
       "path": "docs/apple/technologies/corelocationui.md",
       "title": "Core Location UI",
       "kind": "guide",
       "characters": 2141,
-      "hash": "93ed6b4b451766034c9c7b49842dcd5fe06b058d967b514b172f36b6f8917a4b"
+      "hash": "3c39087733483073f976572a4c4d97e3208357dbbf0c3e27435e06fe5cecd6f5"
     },
     {
       "path": "docs/apple/technologies/coremediaio.md",
       "title": "Core Media I/O",
       "kind": "guide",
       "characters": 3670,
-      "hash": "07d52a12cbcf3c0dcaf51de958696153133835e71f704654beae4a1f1caf3569"
+      "hash": "4fabdb1f871b155051a0f87103a46f08e1be31fc1ca725d7219767cb960f0abf"
     },
     {
       "path": "docs/apple/technologies/coremidi.md",
       "title": "Core MIDI",
       "kind": "guide",
       "characters": 4567,
-      "hash": "c8d2e68affdda2b75f34ad23fc9a37ced04081dc2e2b163ff871d47ae080e09f"
+      "hash": "f2d1372ca4c60e235488899533f067a03491403af00f74e557a33158efe9f016"
     },
     {
       "path": "docs/apple/technologies/coreservices.md",
       "title": "Core Services",
       "kind": "guide",
       "characters": 2512,
-      "hash": "7018cfccc1a2899f8bcc7ea302c105da87d9d5f4501a7543e3248749b03b2758"
+      "hash": "11f415f727c40a66c41d2846871fc619fa90d371f8e3dcf888bdea1174db62b3"
     },
     {
       "path": "docs/apple/technologies/coretelephony.md",
       "title": "Core Telephony",
       "kind": "guide",
       "characters": 3354,
-      "hash": "3f16e5107e5546ffe7096a356145353f6ee4ba0338de9f615c3fbf137ba1dc5d"
+      "hash": "2b1882a45d8cf68cfde7234c037b5b7a308a52ca344b54ecffef3b7068328284"
     },
     {
       "path": "docs/apple/technologies/coretext.md",
       "title": "Core Text",
       "kind": "guide",
       "characters": 3866,
-      "hash": "0da87f3e279f5ff251973c195341082ece3ebb9f8dce1757fe548067429923c2"
+      "hash": "26a2c0e130df28163aee1604c98b68e580a986fc7b18aaaeb987aa42dd34a4fc"
     },
     {
       "path": "docs/apple/technologies/coretransferable.md",
       "title": "Core Transferable",
       "kind": "guide",
       "characters": 3164,
-      "hash": "acdda7392cc205deb56abf26c72c00893a736128c07bb1e9acc4e838eb0848b6"
+      "hash": "3973a32b9258ec53c4cf7fe47c096334bbe327b74f2bf04740ccd70928a11ee3"
     },
     {
       "path": "docs/apple/technologies/corevideo.md",
       "title": "Core Video",
       "kind": "guide",
       "characters": 3837,
-      "hash": "be478e5d830421ec34377a57a7fd1bafee84ab211ca2e00a7b1acb776a293b03"
+      "hash": "d32ba8800edb5355f305dc6a52c5f729ff377ba227e27a48d1d936ac93d7dc24"
     },
     {
       "path": "docs/apple/technologies/corewlan.md",
       "title": "Core WLAN",
       "kind": "guide",
       "characters": 2852,
-      "hash": "45cbc154e326dcd6e027f466427cea8a171c4706a75710fdc2a9489ca177fcc3"
+      "hash": "d945cd082bccfc68c773fc406904ebb24e63395eba6cc8018a66bef8af53bbae"
     },
     {
       "path": "docs/apple/technologies/crashreportextension.md",
       "title": "CrashReportExtension",
       "kind": "guide",
       "characters": 1640,
-      "hash": "8b8093dd00efd12b175fceb3c4209969f6fe8d41eb40843f05e9461ff96c4731"
+      "hash": "6ad60ce0e7e8adc4c72a0e82e1644c8a68d27f7815524a6661f089a004fddb89"
     },
     {
       "path": "docs/apple/technologies/createml.md",
       "title": "Create ML",
       "kind": "guide",
       "characters": 6262,
-      "hash": "947e6e8decafc13579e5073bc0adcc83b767f53b78ce3614360ad1ec292d60da"
+      "hash": "cc345418401cdb273d7d02f4f9e17cdb6780742c05be747d8a454b7bcc32d3ff"
     },
     {
       "path": "docs/apple/technologies/createmlcomponents.md",
       "title": "Create ML Components",
       "kind": "guide",
       "characters": 24425,
-      "hash": "436df510968d3dcfe504fdbe1c2c59c4219b1c9a68817137965eb04912c5f07b"
+      "hash": "e87b26d0f53c7fa2db40c425944c65c453e388ecc8c51b43393608333c04d4a6"
     },
     {
       "path": "docs/apple/technologies/creatorstudiodocumentexportingapi.md",
       "title": "Creator Studio Document Exporting API",
       "kind": "guide",
       "characters": 1747,
-      "hash": "df164f9fbe65c024a48bdb624a5ead39a6dd6eb8ebc09c5da71916e99cd3d71d"
+      "hash": "acd94a03d2869f47937b69a69da6a8be54c3590a1398df4c3a5ac7cc27535f23"
     },
     {
       "path": "docs/apple/technologies/cryptotokenkit.md",
       "title": "CryptoTokenKit",
       "kind": "guide",
       "characters": 3749,
-      "hash": "88890ecd032a9c246f4d81ee13a0ad506b9b13632e3edfbbe240d3d572501fc7"
+      "hash": "9c365e926a3fe4ee264fb83c399b08f4d0fbbfeffcd26a4c966b4be76f0678c7"
     },
     {
       "path": "docs/apple/technologies/darwinnotify.md",
       "title": "Darwin Notify",
       "kind": "guide",
       "characters": 2016,
-      "hash": "36ee1ef3d14906ffca148b91fad78479728fc7e8fbb630ac7e9a40f8f2489e9d"
+      "hash": "f488881ac1d9b361f0a6f454da0f270e51f00e4d0ec051ba0a194d785707e17e"
     },
     {
       "path": "docs/apple/technologies/datadetection.md",
       "title": "DataDetection",
       "kind": "guide",
       "characters": 3789,
-      "hash": "baaa45103ad6bdb50dbd8e0ab88a0fe2936f9fa4633f236e07291d7a5189f743"
+      "hash": "ba83f4b94406b8d153d39e95b5c057760c241e50944613e8c2406f2ca0389e5e"
     },
     {
       "path": "docs/apple/technologies/declaredagerange.md",
       "title": "Declared Age Range",
       "kind": "guide",
       "characters": 2449,
-      "hash": "2ad460a68bd9f42a2be23c420abebd197c0a0a7d0dd182dff1f20d56ae956d95"
+      "hash": "2fc1cd3dbe9bc27fc743ae8c5f0fda0c943c9d2b4c1000fd962e362bd58c8eba"
     },
     {
       "path": "docs/apple/technologies/developertoolssupport.md",
       "title": "Developer Tools Support",
       "kind": "guide",
       "characters": 3081,
-      "hash": "7a99534ac7e836672f89c029751da25df8c8b2fa9dab1b5d52680319c82ba01a"
+      "hash": "600ec433facba27222e92f06c9e5278deb039bea94860b2f1e94de2427c83616"
     },
     {
       "path": "docs/apple/technologies/deviceactivity.md",
       "title": "Device Activity",
       "kind": "guide",
       "characters": 3314,
-      "hash": "3f42ee2055c4773c980adb7fb72473561ae129f3af10fcf67e31bc64512672de"
+      "hash": "cfad08a04fa534f5c78208b4bda92f1123a6b8adc4b9c5e4c80f7265a32b8785"
     },
     {
       "path": "docs/apple/technologies/devicediscoveryextension.md",
       "title": "DeviceDiscoveryExtension",
       "kind": "guide",
       "characters": 4575,
-      "hash": "5eb21f454ad6e6fdfb1ef637145f08a584e6e31cc26f9bf7a72c546ad7c5313b"
+      "hash": "c69fc5077362069eb8023b5c4b887d5cec988403c9693541b91d24b6f3472465"
     },
     {
       "path": "docs/apple/technologies/devicediscoveryui.md",
       "title": "DeviceDiscoveryUI",
       "kind": "guide",
       "characters": 2776,
-      "hash": "0824c2b23bc46ded2e84e7e788a63aaafbff0d663ca841ad2ec6f2c891f804b7"
+      "hash": "be1027fda528785976b282c720751f04d6a200a177bb64d60fe14770742baefb"
     },
     {
       "path": "docs/apple/technologies/devicemanagement.md",
       "title": "Device Management",
       "kind": "guide",
       "characters": 3784,
-      "hash": "616e16999de4d5ec884f01d565ca5d59cb9fd724923757d9a46451b4494e6f9c"
+      "hash": "698c4c80c2b84dfec624ceb302b2fdc0356be6447dc3777e10712f1daff4117e"
     },
     {
       "path": "docs/apple/technologies/diskarbitration.md",
       "title": "Disk Arbitration",
       "kind": "guide",
       "characters": 2610,
-      "hash": "5a7911de0c5f8ab526fd7802828ca10f4cc3bf4199074d3eb26ff10912075cc2"
+      "hash": "528c589899aad7079f29ddb2491bef6a124d9d9a1f2f673617b474f57c400df6"
     },
     {
       "path": "docs/apple/technologies/diskimagekit.md",
       "title": "DiskImageKit",
       "kind": "guide",
       "characters": 3744,
-      "hash": "3c6d06b49f88ce71fa794f95729a873e3899407ab63936591647b53e03d8eb53"
+      "hash": "87b8ce92f27703bf3f1c2a7d1ed8f090c9828e7634585f6580523cb00c3705ee"
     },
     {
       "path": "docs/apple/technologies/dispatch.md",
       "title": "Dispatch",
       "kind": "guide",
       "characters": 4999,
-      "hash": "5c40d6e0157d274e1e3691b266e64f656bbbd825349e418bb3d140aaffd51b96"
+      "hash": "19e523b370a32033b98693a98c739ad8ae0a5f705af29db7a3ff760c2a112d78"
     },
     {
       "path": "docs/apple/technologies/distributed.md",
       "title": "Distributed",
       "kind": "guide",
       "characters": 3897,
-      "hash": "b9e5b65e945a64373cd9ec70d13a1cf45e00bab91f0fbf314d93a6a26553eb78"
+      "hash": "c9038fe33125d09ff30cde4423b623ce357da16d10aed952187ee0b309d133a8"
     },
     {
       "path": "docs/apple/technologies/dnssd.md",
       "title": "dnssd",
       "kind": "guide",
       "characters": 17757,
-      "hash": "0b676464799f185640890cecd4ff6e0f454952ce0521dba70e2952b81c9261d5"
+      "hash": "b5087c7b264cfaf4cd0df822bb016f0a019b2f5ffc76c035e5e0e875c194a132"
     },
     {
       "path": "docs/apple/technologies/docc.md",
       "title": "DocC",
       "kind": "guide",
       "characters": 1348,
-      "hash": "8bfe53781ef67c9bc914e63834a254ff8e089859efc2618c7580e3fe86de592b"
+      "hash": "1479be853aaae3400f268000567665f8d5c52be74ad1296dfb1ff2440eab78c8"
     },
     {
       "path": "docs/apple/technologies/dockkit.md",
       "title": "DockKit",
       "kind": "guide",
       "characters": 2268,
-      "hash": "0ee4856766e05f8f06d74b8bf906cfea723317d648a07f925301f2211cbe7d57"
+      "hash": "fcc73b7feced485b2a90d7c62bec69bf43e039d37cf946dec1c3a66704d668e4"
     },
     {
       "path": "docs/apple/technologies/driverkit.md",
       "title": "DriverKit",
       "kind": "guide",
       "characters": 14110,
-      "hash": "fa2683671521acce83c2d6eda6b5d9f26e58f1b0cac76b2221b7e1b0d5cd23fb"
+      "hash": "fe238fd2152bd243dcb69c7f2156d2a09ab06feab5c52e1ea97ea69d626f631c"
     },
     {
       "path": "docs/apple/technologies/endpointsecurity.md",
       "title": "Endpoint Security",
       "kind": "guide",
       "characters": 15048,
-      "hash": "319d660a411eb088f91455305535c627814c0180ed078fbd7dd9b6c41e801a50"
+      "hash": "f30a052ad425b008f74e2f444aa25b24deaa1b275641ef2e0021172e1382ccf8"
     },
     {
       "path": "docs/apple/technologies/energykit.md",
       "title": "EnergyKit",
       "kind": "guide",
       "characters": 3703,
-      "hash": "8fce4a159870591529b1acc8c6807f2681bddf15059ed4fc09e8df3f2704a2df"
+      "hash": "4ad8bda7e43e16107769491dea0b4bd7dc1c889c5791841e1b26b5e76ee9efc8"
     },
     {
       "path": "docs/apple/technologies/enterpriseprogramapi.md",
       "title": "Enterprise Program API",
       "kind": "guide",
       "characters": 3527,
-      "hash": "76adf046ac6ff3f9d2767a2b4cb13563a25772581390802ab69d9c36198389cc"
+      "hash": "276a05ff9c84711290e84d11bc0f15a36f6ab786d32c74bbda84b57b14f286de"
     },
     {
       "path": "docs/apple/technologies/eventkitui.md",
       "title": "EventKit UI",
       "kind": "guide",
       "characters": 2161,
-      "hash": "1c219b439eec26299d3e3f9893021cf82d1b0a747d251a91856be030debb5e76"
+      "hash": "402c0760b69258fc5cb75cc7714da3e7da2f08594f3ce90e1577fd953e61623c"
     },
     {
       "path": "docs/apple/technologies/exceptionhandling.md",
       "title": "Exception Handling",
       "kind": "guide",
       "characters": 2117,
-      "hash": "06109de9a9177d4ea4de151d776a481e346303d15d2b2cce734b58e9210590f1"
+      "hash": "348027d573372e03042fbe4e4c47664510f63cb21bd990ae43707ece2021c051"
     },
     {
       "path": "docs/apple/technologies/executionpolicy.md",
       "title": "Execution Policy",
       "kind": "guide",
       "characters": 1952,
-      "hash": "cece7f24209e1d113ac85bdef97fee2b633633c05a32ba978cd24c41c8c6aaa9"
+      "hash": "324ee8928e5172d208875bbf4e479e664cd311724182a1a1445940622184acc0"
     },
     {
       "path": "docs/apple/technologies/exposurenotification.md",
       "title": "Exposure Notification",
       "kind": "guide",
       "characters": 5470,
-      "hash": "bac0207bd5765530cb26b7e427714e5be7c9c969319d0e918a212d6dac0009cc"
+      "hash": "1257182df7c8ce994cd9a7ec0557f00418fc4706b54acf35d7c6804c98708c09"
     },
     {
       "path": "docs/apple/technologies/extensionfoundation.md",
       "title": "ExtensionFoundation",
       "kind": "guide",
       "characters": 2959,
-      "hash": "17cb823453bd5e64f74a276084395af20de6423010bde1170d02141867c5b4d5"
+      "hash": "d2a353458a89c3ca4a165439275f6912f06efaf0f317fbe6cf9759c8b5dbe48b"
     },
     {
       "path": "docs/apple/technologies/extensionkit.md",
       "title": "ExtensionKit",
       "kind": "guide",
       "characters": 2755,
-      "hash": "d8d38967d326a0fa167db85a55b355f259b84fcadb611e95349bccd0ce580ec5"
+      "hash": "9cf468110549aacc434d9b6eaba69f4bf5b4c1286c4d8812f904cd0ca8edc2b4"
     },
     {
       "path": "docs/apple/technologies/externalpurchaseserverapi.md",
       "title": "External Purchase Server API",
       "kind": "guide",
       "characters": 4127,
-      "hash": "c1a1b33c18a0d96456d852bc67550ea17028e23d695ed175490633e654bff303"
+      "hash": "2621c7e4a9d6508d12d3226255bd90037db41383a552540048cf22ecd5737d66"
     },
     {
       "path": "docs/apple/technologies/familycontrols.md",
       "title": "Family Controls",
       "kind": "guide",
       "characters": 2741,
-      "hash": "e999e91f3f6afc4d150c6ed776dd2b55490092a37648bcc1c79d56ff4e3bdde3"
+      "hash": "097958fd574dd3bdb3e5b8a1a705144d06711f1bcccb7b006d99932a363bff79"
     },
     {
       "path": "docs/apple/technologies/fileproviderui.md",
       "title": "File Provider UI",
       "kind": "guide",
       "characters": 2203,
-      "hash": "34ab45d78f7c42ce25370c3f1fec645ca262e8bbf39e678c4aae82d47c5d49a6"
+      "hash": "f593bf17e20b5ff86ca4c77dd97559db422a36d65eb1a664922e23d917d322bf"
     },
     {
       "path": "docs/apple/technologies/financekit.md",
       "title": "FinanceKit",
       "kind": "guide",
       "characters": 5302,
-      "hash": "cb78b2631744e8bb0593a3b4c270280dfaa7eed395bd6eaf73b2d616b127488d"
+      "hash": "0c9a5fb28e432c86ad38d12d561bb1fd2c1c48de8d23da82eee04b9a104643bc"
     },
     {
       "path": "docs/apple/technologies/financekitui.md",
       "title": "FinanceKitUI",
       "kind": "guide",
       "characters": 2891,
-      "hash": "9bc6a4e0c942361849ea88b8dee9324f41246b3b6ee03877bc57f23da5387214"
+      "hash": "295d01fd1f9560441f592eb40f0583db9f9a2239acba49131317d6370814c78b"
     },
     {
       "path": "docs/apple/technologies/findersync.md",
       "title": "Finder Sync",
       "kind": "guide",
       "characters": 1901,
-      "hash": "c7727d211f8211091d7c0477276e2a90a286eb83bb63852949810bd28da1e0f4"
+      "hash": "45f738c06e385b681cc95fa6a46013fb4b3b9dfae4c9000ab3b07f442f49b8df"
     },
     {
       "path": "docs/apple/technologies/forcefeedback.md",
       "title": "Force Feedback",
       "kind": "guide",
       "characters": 2485,
-      "hash": "4f96facbe4ad41af55956f47e4dfd9f73d2b7760a144302427099990bb8f9f16"
+      "hash": "105effa83e7924afee4efa9614bfd42282f4399bcbe551820a78db65f1c41fee"
     },
     {
       "path": "docs/apple/technologies/foveatedstreaming.md",
       "title": "Foveated Streaming",
       "kind": "guide",
       "characters": 3844,
-      "hash": "26d9cab0fe9a46c2ca627ee3e830a106100338a2df557bae00ae9286605375b1"
+      "hash": "fe31563de5cb702ab26225ea827da9611b11b31c7d45ce4d4cad733f32c51e1f"
     },
     {
       "path": "docs/apple/technologies/fskit.md",
       "title": "FSKit",
       "kind": "guide",
       "characters": 4714,
-      "hash": "c20e90d265840797710f6e08003defeeed6e2583a2cb7ddb9bd988f3b665bade"
+      "hash": "c9500770820533a1b442c78bc9d8d0e20627cdd727c8bf4d4d5e868def25ab01"
     },
     {
       "path": "docs/apple/technologies/gamekit.md",
       "title": "GameKit",
       "kind": "guide",
       "characters": 9019,
-      "hash": "c077df632e51ef69f782b42dc2b3f1f665f78fca9525b05dfade43491a404bce"
+      "hash": "21884819035efaa14e93d283904a25bc0f823e4172aab91ca94d6bc776a22ae8"
     },
     {
       "path": "docs/apple/technologies/gamesave.md",
       "title": "GameSave",
       "kind": "guide",
       "characters": 1910,
-      "hash": "3f4e1eecde6f04b38861e434b875dd60ae0b10e280ee3ef6e418eaccf1a749ca"
+      "hash": "f94d59d5ca54f00ebb4d880da6091ae10c3ecc06bf0e2332f9578051ebc48a8d"
     },
     {
       "path": "docs/apple/technologies/geotoolbox.md",
       "title": "GeoToolbox",
       "kind": "guide",
       "characters": 2400,
-      "hash": "dba4448cddb2f2c30119095f57826b2051d740c17d267860dfb378b4820f2d5d"
+      "hash": "8a0ebc041febc0cef8fd96b7692235ddecefe8e933c14c37ee384f4176e44e28"
     },
     {
       "path": "docs/apple/technologies/glkit.md",
       "title": "GLKit",
       "kind": "guide",
       "characters": 4988,
-      "hash": "a67e39a0810ff433d3f3253d9eb7edbce8e25f4f96cf89ddeb4fcca787c2e8ca"
+      "hash": "0c24eeafd28ec42b580578f8ed4726ee1b0ceb7c325c7d2e2d7fb1d4c0f21fdd"
     },
     {
       "path": "docs/apple/technologies/groupactivities.md",
       "title": "Group Activities",
       "kind": "guide",
       "characters": 6338,
-      "hash": "198436b371b4191509bf0b009b5b578a230b6d4660eaccb083f3acd45706226c"
+      "hash": "d5a93bd35332e22dc360c92f4e697a097e83716bee5daf2cbe13760a6c5567dd"
     },
     {
       "path": "docs/apple/technologies/gss.md",
       "title": "GSS",
       "kind": "guide",
       "characters": 2593,
-      "hash": "1b75974a15529d65c350c7a8541f653e369ae067803a26ef7f426cc2d4f2ed9d"
+      "hash": "64b4b42bfac37a5dcef79e6d8f019689409ad877df750e8d2ca8e5af904d83bb"
     },
     {
       "path": "docs/apple/technologies/hiddriverkit.md",
       "title": "HIDDriverKit",
       "kind": "guide",
       "characters": 7687,
-      "hash": "4aac8243a6eb9b06ef1e160a7945c8d37736f78b3ae3817fac55288780bfa534"
+      "hash": "d68aa22f6d477a0148727b9b3ac99060857e10ee92ff2d874057c3aa639049b6"
     },
     {
       "path": "docs/apple/technologies/homeextensions.md",
       "title": "HomeExtensions",
       "kind": "guide",
       "characters": 3845,
-      "hash": "a670c13ccfcf64619363b425b30c9b5944d5eeacf417f138bcaeefde0ca7f9af"
+      "hash": "a4391dcccab639d20c3b907cac90e2a10abd2e1e87634a85d12ec03d5d93d58e"
     },
     {
       "path": "docs/apple/technologies/http-live-streaming.md",
       "title": "HTTP Live Streaming",
       "kind": "guide",
       "characters": 3536,
-      "hash": "deaf57384943ce366ff21357449d47145746861e8521c65312f8f63dbc30aca8"
+      "hash": "ecdba78f26e6b132bf348dc764e552c17c0e00a2529530efd46085f1e911c34a"
     },
     {
       "path": "docs/apple/technologies/hvf.md",
       "title": "hvf",
       "kind": "guide",
       "characters": 2973,
-      "hash": "e93fdbb5dd92b5d1a69a3fa94dc5d9f42064d95ba7c6307dd40de67001e40748"
+      "hash": "4e641f0c0139e2a9861fbbfcbb79630b9592c9f54deaa4f85edfe0c1f3da73ab"
     },
     {
       "path": "docs/apple/technologies/hypervisor.md",
       "title": "Hypervisor",
       "kind": "guide",
       "characters": 5838,
-      "hash": "ca0176ac836409b82d0967c22e2b03567cac0c6f465f8845f712c32785316e10"
+      "hash": "fceb4d8beefede39ba7921c88edf353e70795e43b33777f46a4747f8dde02841"
     },
     {
       "path": "docs/apple/technologies/iad.md",
       "title": "iAd",
       "kind": "guide",
       "characters": 3344,
-      "hash": "3a2b84bb8073030def209c6fa7db608b2997d4a8b4b385c4ce99d37f0cf474e2"
+      "hash": "13c49b86c3cf6a19a33719bca383e92c7903ff5542512112e07c03e865c2ee82"
     },
     {
       "path": "docs/apple/technologies/identitydocumentservices.md",
       "title": "IdentityDocumentServices",
       "kind": "guide",
       "characters": 4251,
-      "hash": "91a7cf10c76eb77fa1d53a67e8ca32914bcb7efff31b6277fe2a2a9826456e0e"
+      "hash": "890e824e768fe6408da7ce1dc8c98eb5cd3b295354a628fe95b1d4533f071d0a"
     },
     {
       "path": "docs/apple/technologies/identitydocumentservicesui.md",
       "title": "IdentityDocumentServicesUI",
       "kind": "guide",
       "characters": 3772,
-      "hash": "18bf115a295f185185933d840878d2076cc601c77b3d447586c2601c97954079"
+      "hash": "f42bee78c8e7b053b7e0db90353c79a3d74da66579f765f7a83747f72cf9109d"
     },
     {
       "path": "docs/apple/technologies/identitylookup.md",
       "title": "SMS and Call Reporting",
       "kind": "guide",
       "characters": 4061,
-      "hash": "d9e5d09ee63b0313cdd15255284ed93f0c72645338d28761f2a08d08021beafe"
+      "hash": "852b6e4f81e8c66b85a71ee8ed91c9898cd2894fb36343b2e03e2c5f62383261"
     },
     {
       "path": "docs/apple/technologies/imagecapturecore.md",
       "title": "ImageCaptureCore",
       "kind": "guide",
       "characters": 4264,
-      "hash": "176c73cf62213003f28e25ca0facf33b626c964d6afde6d49f73b619b8ba3bfe"
+      "hash": "1c8a417d96214c6ebcb184f0f763c055d38396a4ee5ceaec3f83f8a2ce9e0e72"
     },
     {
       "path": "docs/apple/technologies/imageio.md",
       "title": "Image I/O",
       "kind": "guide",
       "characters": 9819,
-      "hash": "a2b0240458cc646c41b1dae04c8b15e1d8abf54be8cef07e1847434b1ccd07a9"
+      "hash": "452c3d90af842db870ae9738887551fe480c141971832f0bfab048323e129b95"
     },
     {
       "path": "docs/apple/technologies/imageplayground.md",
       "title": "Image Playground",
       "kind": "guide",
       "characters": 2955,
-      "hash": "c1436a8b3f0a98db0baa1f1bbd4b430e444f4e8e27bfd03c584648ae5e374772"
+      "hash": "0967f6713580e1f14f50cb77729a790b71889a10e8799d12b6ad133de3896f79"
     },
     {
       "path": "docs/apple/technologies/immersivemediasupport.md",
       "title": "Immersive Media Support",
       "kind": "guide",
       "characters": 4715,
-      "hash": "66dfb54d63d354c0151217c1bf30729947639cbe3d93be11ea983b3907cfd491"
+      "hash": "7f9d1b642aaaf0d0401e74ca78c583e83d4a04c3834ee2d50c4b3e66587b89ef"
     },
     {
       "path": "docs/apple/technologies/inputmethodkit.md",
       "title": "InputMethodKit",
       "kind": "guide",
       "characters": 2443,
-      "hash": "e532fdc4864674536527f94b93f99fba05c02dd6ed088a7b15de7d9f33b49072"
+      "hash": "ce16e256d6135bcd7f2ec5e5348fdd939c21f611a01be8e751ee79b20532e48c"
     },
     {
       "path": "docs/apple/technologies/installer_js.md",
       "title": "Installer JS",
       "kind": "guide",
       "characters": 1985,
-      "hash": "45523b9427660ac30f83ae68b7f5cf2e4e6e24aad41d8dddc0153fde6d4bffc7"
+      "hash": "81c88e451c6aef05d3e1da41ca4f5818c10b750fac597486305314ab5f2dfc2b"
     },
     {
       "path": "docs/apple/technologies/iobluetooth.md",
       "title": "IOBluetooth",
       "kind": "guide",
       "characters": 6561,
-      "hash": "3c0bdf6df2b7fc445afe19e256381bb6ad2cafe11f3f7abe469517dbf0c176b2"
+      "hash": "0d05479a62aa9d6c9cde5e44b357bff213cc2b4c66b7e9eb76b30af977f8faa3"
     },
     {
       "path": "docs/apple/technologies/iobluetoothui.md",
       "title": "IOBluetooth UI",
       "kind": "guide",
       "characters": 3403,
-      "hash": "f5e73a279336ec40149e4b1c8f9c0a953bdd26e2b11e3dce6de76871f95edd48"
+      "hash": "6c23a85ba0bc912f2075a00f7a037caf5534dcef37e8de1e6fc2c1b22d414776"
     },
     {
       "path": "docs/apple/technologies/iokit.md",
       "title": "IOKit",
       "kind": "guide",
       "characters": 2367,
-      "hash": "5b03572236659ab9b117a2b23290b35299aed431ed25a5f3c5f36ea1478c4b32"
+      "hash": "3f880e6f000f0d621c4c98be98245f1ee89f62ef71093e09509c4ccd9891533d"
     },
     {
       "path": "docs/apple/technologies/ios-ipados-release-notes.md",
       "title": "iOS & iPadOS Release Notes",
       "kind": "guide",
       "characters": 9798,
-      "hash": "a22c0b983b9501c78a210d29a3beecdeebbb683f99edd6cb322fe00123020878"
+      "hash": "f6e6e77a66a4d1ef053fe9eaae4fe5658945e26f1a485b5dd37936fc4840cb7b"
     },
     {
       "path": "docs/apple/technologies/iosurface.md",
       "title": "IOSurface",
       "kind": "guide",
       "characters": 3998,
-      "hash": "37b16375837ef641fb5f3f4fa864d9701ab45d8b0a95073763c5b071766ea51d"
+      "hash": "c7efdff86bc8b93e85a1e8380d88b2928f950d0fb6afb514873869407ce5eb99"
     },
     {
       "path": "docs/apple/technologies/iousbhost.md",
       "title": "IOUSBHost",
       "kind": "guide",
       "characters": 4017,
-      "hash": "cb7aa063f8ebdd25292b8dd8ccb7cb1f289fb04b6fe75ea31d5a195443ce08b4"
+      "hash": "ce5fdf67a147a02867305fdf1240cd6b06249d384e7947bc33b088be10580fc2"
     },
     {
       "path": "docs/apple/technologies/ituneslibrary.md",
       "title": "iTunes Library",
       "kind": "guide",
       "characters": 2389,
-      "hash": "dc41e5331b3fafa503bbaf82eece61e7a1e33dc9e8277c5f1c4c5117e7285a12"
+      "hash": "ad6b367ee18f35a647fd08d102a300466f816904c1c9b25d5c305b8825047e3f"
     },
     {
       "path": "docs/apple/technologies/iworkdocumentexportingapi.md",
@@ -1308,1155 +1308,1155 @@
       "title": "JavaScriptCore",
       "kind": "guide",
       "characters": 4136,
-      "hash": "96ecc4d56e0b1d0441a6630ba804fc559ffee2251cdc2eea55db30544117499b"
+      "hash": "f6748e172b8c4be4748cb3f4fd085e8728c268eef7526be1ae65a0a13a60d83e"
     },
     {
       "path": "docs/apple/technologies/journalingsuggestions.md",
       "title": "Journaling Suggestions",
       "kind": "guide",
       "characters": 2872,
-      "hash": "7cdd2b1cf9bb996f8744c7e7e9fe3110d66ca661d97b49754c8aeed294e606df"
+      "hash": "9aa1664a0d31ba7e217b75c8aad5d382b17884c7b76ec40560fc7ba42f2ae2b0"
     },
     {
       "path": "docs/apple/technologies/kernel.md",
       "title": "Kernel",
       "kind": "guide",
       "characters": 5709,
-      "hash": "16fdf427472e674ad7c97dec031ecdbbb47e36deed773dc0954092a5ea1803e8"
+      "hash": "f6bf2313d7ad4988589ebe0c2dad458c56a9aa2fa9f731958b17f4a5d3558f50"
     },
     {
       "path": "docs/apple/technologies/keynoteinterchangeformat.md",
       "title": "Keynote Interchange Format",
       "kind": "guide",
       "characters": 2920,
-      "hash": "81f107a6b7b01a1592cf4626c20be93e1425ca3906974d457121437143fcc763"
+      "hash": "10fe658c69db64dfe18fd66b2741c2a5c9b0314ddc762e7080166c564181db30"
     },
     {
       "path": "docs/apple/technologies/latentsemanticmapping.md",
       "title": "Latent Semantic Mapping",
       "kind": "guide",
       "characters": 1925,
-      "hash": "99bb2fe20d9b49b3184baac2b05c2f474e7512afcb90b553cd12734ab83eee2d"
+      "hash": "632db227addd4c66923fcac500c9c7ceece6dfbac31f823e8f361a89568fa9e6"
     },
     {
       "path": "docs/apple/technologies/lightweightcoderequirements.md",
       "title": "LightweightCodeRequirements",
       "kind": "guide",
       "characters": 6189,
-      "hash": "b81ecae08a56093b1f23f7fc74033abff5db23e6caf5ef379c5f35dc446d8eca"
+      "hash": "ee52bfcfa9d97df374f58dcdc313a5d0b5ffef2136d065cc5849ddb1a2cfab09"
     },
     {
       "path": "docs/apple/technologies/livecommunicationkit.md",
       "title": "LiveCommunicationKit",
       "kind": "guide",
       "characters": 4758,
-      "hash": "f2b0cc728877a390cc11d9b210d39ac7474688edc377d07d2fb5ec340a91fa12"
+      "hash": "b29a9b91d1555087243888598e447853ce7e0c08618a933b1552e7020bd1b7e1"
     },
     {
       "path": "docs/apple/technologies/livephotoskitjs.md",
       "title": "LivePhotosKit JS",
       "kind": "guide",
       "characters": 1985,
-      "hash": "b903fbbf5b34305affb49d06809bb3312ec0641a41d118857604806d27a0c687"
+      "hash": "e17d1f0df59fe198c39e64c6401483368d03f98c1c9a9f21e9909a082d45d409"
     },
     {
       "path": "docs/apple/technologies/localauthenticationembeddedui.md",
       "title": "Local Authentication Embedded UI",
       "kind": "guide",
       "characters": 1982,
-      "hash": "69ec3839b363b9de139c3dc025b75501d8c8fac2add304e55fbd34d86f0f963f"
+      "hash": "a06045d2548ad7758d6e3fe40a58edde0ae7c07ea5829ec709e0766e4584eb4b"
     },
     {
       "path": "docs/apple/technologies/lockedcameracapture.md",
       "title": "LockedCameraCapture",
       "kind": "guide",
       "characters": 2547,
-      "hash": "ebb68e1537cb93691d9c92aed3c4d2ba3d06e047406b5c06b70b693284357765"
+      "hash": "91836e407162a0a2498c1504c81594f8aa89a99c0a39bc325a4c9f1b1e7c25a2"
     },
     {
       "path": "docs/apple/technologies/macos-release-notes.md",
       "title": "macOS Release Notes",
       "kind": "guide",
       "characters": 9772,
-      "hash": "a4c21ace22218a2f5f047ccc13c23960197d65269e7da21a1a5aea0b44f24c0b"
+      "hash": "3573d19edb5d5bd9340f873d431e7f64c59e4f330de90246a4e0f5c4d1e91e50"
     },
     {
       "path": "docs/apple/technologies/mailkit.md",
       "title": "MailKit",
       "kind": "guide",
       "characters": 2997,
-      "hash": "7ced4bbab033a214f069646ea6c218218c597ced4f85c272669d7dcc6b0cdfee"
+      "hash": "05648017c57b6b9af76a42abb00fd9ed5428c12002ce906fb587f1e6fe0f3d42"
     },
     {
       "path": "docs/apple/technologies/managedapp.md",
       "title": "ManagedApp",
       "kind": "guide",
       "characters": 2768,
-      "hash": "aebeebf9ca84c3f48fc901a158f8a444b18c65a4b6c53457170744e4578c2af1"
+      "hash": "1014fbf9aeabc6e4b62677ee973215d065991dfdbb9049ea721d1b4d78d82fae"
     },
     {
       "path": "docs/apple/technologies/managedappdistribution.md",
       "title": "Managed App Distribution",
       "kind": "guide",
       "characters": 3006,
-      "hash": "3071448f22f0c33424f42c24e11787b9889d08aa8f3ba209985f4fda4397b0c7"
+      "hash": "885eb055bbb0e504e8d67ff966e434406f855cf10a324cd7d8165a36f300a614"
     },
     {
       "path": "docs/apple/technologies/managedsettings.md",
       "title": "Managed Settings",
       "kind": "guide",
       "characters": 2851,
-      "hash": "b3b5245226861bc0a2c0fa5b2960495c2613e3f181dcc91acf645c1b72455ab6"
+      "hash": "2fbc3072ad60d29fac1e53c0d91b93ad293b8340589010699857a427289284dc"
     },
     {
       "path": "docs/apple/technologies/managedsettingsui.md",
       "title": "Managed Settings UI",
       "kind": "guide",
       "characters": 1769,
-      "hash": "12656916e37392fd2fa4bd55e0df44578dd8ad73ff16e52ef6b49b978a188111"
+      "hash": "9426db5e5eb09bbbaaf61c313a2542ee63bd10820e03d3d6b13e9ea2826059f6"
     },
     {
       "path": "docs/apple/technologies/mapkitjs.md",
       "title": "MapKit JS",
       "kind": "guide",
       "characters": 2308,
-      "hash": "f32ab007f8d472434a3954c9ac8518262f41863d79402679538a21c44f5d3a75"
+      "hash": "37667fd08d9be0d2f4e58e60ed24dc4a7c91bdea70d76fbba60b53eb3cc19e4e"
     },
     {
       "path": "docs/apple/technologies/marketplacekit.md",
       "title": "MarketplaceKit",
       "kind": "guide",
       "characters": 6591,
-      "hash": "c7a397f212c92e5a034e36bc079cfaa73e21e567996a7b3d68bbf46bbb5ebbf7"
+      "hash": "f360e4a1b81125c17e49d357210c9ea38821b73542fc4dc96d2b654e099dac65"
     },
     {
       "path": "docs/apple/technologies/matter.md",
       "title": "Matter",
       "kind": "guide",
       "characters": 51737,
-      "hash": "4808539b42aff96a19c8ddde518d8b1a238104eb3cb9133fb334d77f47cfd17a"
+      "hash": "58741ea9a67192d94971e6b33606df02c29ddf641489845501636eef4d6e1237"
     },
     {
       "path": "docs/apple/technologies/mattersupport.md",
       "title": "MatterSupport",
       "kind": "guide",
       "characters": 1958,
-      "hash": "e1c08270fd2ef36b37d30b34074fcf915090b6e50a5c8c4f52bece4751db5bc7"
+      "hash": "01a3ffa1923f69ddf59d957a7f1aea2eb3948bcccd4e3da116deefd50384a8d4"
     },
     {
       "path": "docs/apple/technologies/mediaaccessibility.md",
       "title": "Media Accessibility",
       "kind": "guide",
       "characters": 1941,
-      "hash": "96b17aa12256303011f1810d2d5e149d2a362964c2857aeec8f53e856f2fc15b"
+      "hash": "dbd8c03abc14770ca63d3b812e98f0a436c415c9edecf316b0304427cbb75e59"
     },
     {
       "path": "docs/apple/technologies/mediadevice.md",
       "title": "Media Device",
       "kind": "guide",
       "characters": 3143,
-      "hash": "ff0d09334fdc31d09f935e9873fe1d3575101ce891b200c88b6ba370f50336f5"
+      "hash": "7a9e17fdfcf5f2a7a2fa35e73c48f72390e382262cc293798d24c42d02e77fe8"
     },
     {
       "path": "docs/apple/technologies/mediaextension.md",
       "title": "MediaExtension",
       "kind": "guide",
       "characters": 6066,
-      "hash": "a883fca73e05ec9b6f6de4749f3eecbfa66aadd3cb78ba30dc00f873ca0ffd20"
+      "hash": "adad4ad2d20e5c9c8562bc571626712130767f8611cfcbd0ee651f9210c6542c"
     },
     {
       "path": "docs/apple/technologies/mediaintelligence.md",
       "title": "Media Intelligence",
       "kind": "guide",
       "characters": 2721,
-      "hash": "633b6f52803f021bb8a56c3320309ee619cae7e88c0efa9899d6b3e35638116d"
+      "hash": "c7fb6959d1bdbac9c0fdc4c2c45fb3e18c9509376a7ebb331d73df55e380978b"
     },
     {
       "path": "docs/apple/technologies/mediaintents.md",
       "title": "Media Intents",
       "kind": "guide",
       "characters": 1968,
-      "hash": "20fbf3506266e231e051a5bc5cefcbc6b4ae3f96237fd1c852259b8daf3c33e7"
+      "hash": "c427a5e67d120f786980615ab07bae002849293c506093c5aad20087162acc08"
     },
     {
       "path": "docs/apple/technologies/medialibrary.md",
       "title": "Media Library",
       "kind": "guide",
       "characters": 2082,
-      "hash": "e2a5a424eb380e6b5afe1027f6aea416a3b961597fa9078ed8838eade279fcbd"
+      "hash": "a11fea44e67442fecbe54386aefd6e1b7cbc4a8af1d19895a2fa50662fedd05e"
     },
     {
       "path": "docs/apple/technologies/mediaplayer.md",
       "title": "Media Player",
       "kind": "guide",
       "characters": 7133,
-      "hash": "629593faa3f07cfba2db72a1b1eb081d910a49c51d481e03553f90d75c8e19a6"
+      "hash": "f301470fad4124c45c49cd90013fa7e943a91c8bdaa35bba788ebbcd59b4ffbd"
     },
     {
       "path": "docs/apple/technologies/mediasetup.md",
       "title": "Media Setup",
       "kind": "guide",
       "characters": 1755,
-      "hash": "466053a033b042f506f2a86105b34143696379f80eef0f8da6d9affc2f44ce34"
+      "hash": "3982c7d8ac3ccccf7c7a132cc0d84f8bc622e48815975cc72c28531eece73ecb"
     },
     {
       "path": "docs/apple/technologies/mediatoolbox.md",
       "title": "Media Toolbox",
       "kind": "guide",
       "characters": 3163,
-      "hash": "5b83dda1adfe62949ac340e99c6fab114ccc9ce909240c1311bc205efb291ab2"
+      "hash": "fa56cc39e2ff07e7baad065f7cb7f7a8b55958205150e70dc5e242920e4ecd46"
     },
     {
       "path": "docs/apple/technologies/merchanttokennotificationservices.md",
       "title": "Apple Pay Merchant Token Management API",
       "kind": "guide",
       "characters": 6377,
-      "hash": "52f41da4c87a03a8218d8b9c21abdbb0a2734eb7d2123f69270ab76597d49149"
+      "hash": "cdc1dda6bdd29c1f0e22e74268b36cfa48a0988bfb598a25f9a5c6c07466c9c7"
     },
     {
       "path": "docs/apple/technologies/messages.md",
       "title": "Messages",
       "kind": "guide",
       "characters": 4894,
-      "hash": "57290ac36ee3c361b4a4bd1e933caa952369b74cfd1995935dc4b87e89d8fb68"
+      "hash": "839f050ca750c6fb7f3bf783bba53b19cbc5c812ed1deb52575d8b4f7ee3f6c8"
     },
     {
       "path": "docs/apple/technologies/messageui.md",
       "title": "Message UI",
       "kind": "guide",
       "characters": 2498,
-      "hash": "8233b3dc03af40d4192a6b3693e19bad701168e9b66c461e889c12a5d5f5884d"
+      "hash": "6a37830d7e8929f8f936ef1683c027bd071331b7c75b95d369d7f22cf4574550"
     },
     {
       "path": "docs/apple/technologies/metalfx.md",
       "title": "MetalFX",
       "kind": "guide",
       "characters": 3785,
-      "hash": "294133b8996829af794db9aa7a04ac56a626b4738387e0fe8373e899a6d70cfc"
+      "hash": "5354ee3a6a8bc7aa479095eb8b65c355de94ed6bd3cbb41d426e99fdd29c477d"
     },
     {
       "path": "docs/apple/technologies/metalkit.md",
       "title": "MetalKit",
       "kind": "guide",
       "characters": 2521,
-      "hash": "9162e68bdad6298fa9aed1236aea3e7c2e6cdf791b38f966b5b7a98b10172b31"
+      "hash": "c5e9b621f9e6dd0af8e4480cb232e71ccd83e2b3b8ca428765af498cccf14b63"
     },
     {
       "path": "docs/apple/technologies/metalperformanceshaders.md",
       "title": "Metal Performance Shaders",
       "kind": "guide",
       "characters": 24682,
-      "hash": "60421458c37a58793cdf0adbc6234e46d3166aab57807b0bbdbd6edcbacfb677"
+      "hash": "c02edb0505b586b43c140b8b26de0eea97dfbb03787c171acd6204b1af4c328e"
     },
     {
       "path": "docs/apple/technologies/metalperformanceshadersgraph.md",
       "title": "Metal Performance Shaders Graph",
       "kind": "guide",
       "characters": 10172,
-      "hash": "75aa3dcb559413b331206ab0f9d07d288e230f5f8ceb5ee61a1c1c166292fddd"
+      "hash": "122a4010816772a9a730459fd961519121210f61b49a45bfd334df4861f7554a"
     },
     {
       "path": "docs/apple/technologies/metrickit.md",
       "title": "MetricKit",
       "kind": "guide",
       "characters": 8375,
-      "hash": "8cf4152d885082da51a65c0c6174fa879461b745208b6298f7acf9b4c0eda505"
+      "hash": "61d3faf3f14ced6be8e16c5b0fbe7545bfadc436172eb4e1a7a8f635a01db5aa"
     },
     {
       "path": "docs/apple/technologies/mididriverkit.md",
       "title": "MIDIDriverKit",
       "kind": "guide",
       "characters": 2880,
-      "hash": "8ec0804d73270838ef67ff123fc91fade71b17f79de5d66f5bf136ee65548144"
+      "hash": "0cbf74c761768e73e3b67bd52659037474879d99bdd38ba5550326f093d25222"
     },
     {
       "path": "docs/apple/technologies/mlcompute.md",
       "title": "ML Compute",
       "kind": "guide",
       "characters": 2064,
-      "hash": "9d7e21d268dff18d9d4972983090ed4e2b26e452398db29e72a552b4f80362e1"
+      "hash": "2c06d29a4f33e5bf4ee71d3b3239f898e57da28176efa67294fa1bac4e8b7d24"
     },
     {
       "path": "docs/apple/technologies/modelio.md",
       "title": "Model I/O",
       "kind": "guide",
       "characters": 9460,
-      "hash": "fedae301092c0ad64567e8325d5090c6ad988c01b9aa4b013dbd19ea1bacf0fe"
+      "hash": "1b06b16955681d74b0ab15d6b7b4e968f45e92049e73cf49e70d219512fa4614"
     },
     {
       "path": "docs/apple/technologies/musickitjs.md",
       "title": "MusicKitJS",
       "kind": "guide",
       "characters": 1368,
-      "hash": "bced595d43900cac9594c41e8ed6024ecaa71ba09158fb5b407fc2d36bf86760"
+      "hash": "193745eae0d29010d1485c0c5a660e1fc3d463afccb496daae1786285f364d40"
     },
     {
       "path": "docs/apple/technologies/musicunderstanding.md",
       "title": "Music Understanding",
       "kind": "guide",
       "characters": 3226,
-      "hash": "bf64b2e43945eab43fe32bb6e411d085082f61be968346e0cd846d90c011771a"
+      "hash": "d2c49e60ddf1becf80d838c3a59ab3e309a62b1bb964d98db56a025acb19914f"
     },
     {
       "path": "docs/apple/technologies/networkingdriverkit.md",
       "title": "NetworkingDriverKit",
       "kind": "guide",
       "characters": 5893,
-      "hash": "347aab6c2eb932493fb62368f058af6f504677f2721761d1bb40223c16d066bb"
+      "hash": "6fe8ed66d8883e965d6d5b1e1a24206723d98850fd4b0098b47b50f36e388ecd"
     },
     {
       "path": "docs/apple/technologies/notaryapi.md",
       "title": "Notary API",
       "kind": "guide",
       "characters": 2667,
-      "hash": "69491e79b7bfaa17ea9de1de85060e154b6c4d756b37921ffb9d70e570574d4d"
+      "hash": "6c5e295cc375ef1f2ebd66fcfc0ad1044b8f985f309266ee79ffc1b47361ee81"
     },
     {
       "path": "docs/apple/technologies/notificationcenter.md",
       "title": "Notification Center",
       "kind": "guide",
       "characters": 2344,
-      "hash": "69144062faef453d90ffeeabfa87ce4ee32748b9e5c82d645025e8bd6a35cded"
+      "hash": "1396af7ac8d3b26bfbf648f317aab8b3e8db0d4e2db7346e5aca6fd0a92f7d6a"
     },
     {
       "path": "docs/apple/technologies/nowplaying.md",
       "title": "Now Playing",
       "kind": "guide",
       "characters": 3306,
-      "hash": "5e84b894058adf2f2d2693151dfa872f2b9ac69971f0529f1103eb23d820d972"
+      "hash": "9b3a4726b363885bd345919297993f8c59107e35541fcdd3a886534b20f6cf3e"
     },
     {
       "path": "docs/apple/technologies/objectivec.md",
       "title": "Objective-C Runtime",
       "kind": "guide",
       "characters": 2778,
-      "hash": "affb5f7b64a591c66dcf1e36921e9bfd5f99b5955de7a30f21e2a44d0e79d24e"
+      "hash": "aa1ce8f060e5ecef73dd604bdaf7937e381944cb408e400745c6afc00de0bbef"
     },
     {
       "path": "docs/apple/technologies/observation.md",
       "title": "Observation",
       "kind": "guide",
       "characters": 3136,
-      "hash": "ed651d7d17428af3a95d7c6f8477ce716a7c7ba0c6753aec041e7e783fa4a778"
+      "hash": "c3b5574dd8a73d5e27c298daeb8f7eac90e388400d91e5d4e21af69f426b8bde"
     },
     {
       "path": "docs/apple/technologies/opendirectory.md",
       "title": "Open Directory",
       "kind": "guide",
       "characters": 3463,
-      "hash": "df7f6134bdc2f32cea6972902a057c894d7c69dc03ea0bff26866a3ad4386d5d"
+      "hash": "52fcab0f9a6c6052bbf73cda81c7672456910cb2580e16cf32e5824604b454c3"
     },
     {
       "path": "docs/apple/technologies/opengles.md",
       "title": "OpenGL ES",
       "kind": "guide",
       "characters": 2946,
-      "hash": "9752510b6f9a2bed2f21205305b6f13b99d740c8d0443fa4eff36863323e4a7d"
+      "hash": "a538bb50e496a9b591d4b4a8dd4f20238c062eb3693f9157d6e3efb3df1318c6"
     },
     {
       "path": "docs/apple/technologies/packagedescription.md",
       "title": "PackageDescription",
       "kind": "guide",
       "characters": 1944,
-      "hash": "4ab40d7c5b4fb21cd20bde8eea515c42b73fc34e42048a153090e36462fce27d"
+      "hash": "b257fe87a38e914294cd5e6ce89de9120198a676c4ada1a760f344a42357495e"
     },
     {
       "path": "docs/apple/technologies/paperkit.md",
       "title": "PaperKit",
       "kind": "guide",
       "characters": 3378,
-      "hash": "d61fc756f591ea8d2550f2237dcec97dea3ac8e84e628e4d31f540f61ea197d2"
+      "hash": "86b10204780d0e8d650b9a0e02d5698b1594e8d397c6b77d83506a1560fb2a49"
     },
     {
       "path": "docs/apple/technologies/paravirtualizedgraphics.md",
       "title": "Paravirtualized Graphics",
       "kind": "guide",
       "characters": 3555,
-      "hash": "76ed1a4273347595f88bbc296d18464f40db8117d302a2f932b7117e458ec59c"
+      "hash": "800b9b98bef36e462ae5782fc9f7f43bea7fab62573038e0d58970ea734f2594"
     },
     {
       "path": "docs/apple/technologies/pcidriverkit.md",
       "title": "PCIDriverKit",
       "kind": "guide",
       "characters": 10221,
-      "hash": "ef29d1b82d80cb6a1258afc9c444a1ff19cea0356da12d0223bf03aea778d136"
+      "hash": "b2a8785b272bc2f47ec43690ff65f1852b09e0a9ba62c4009dea3456177db970"
     },
     {
       "path": "docs/apple/technologies/permissionkit.md",
       "title": "PermissionKit",
       "kind": "guide",
       "characters": 3453,
-      "hash": "96383f1b09600347373676f7b069a9c440a55eb1bbe99614c5cddf77f90ef7a1"
+      "hash": "e7800d9f72dafd3f6773d715ea81e0ec5381c86b1d7145be037494597c4a86c3"
     },
     {
       "path": "docs/apple/technologies/phase.md",
       "title": "PHASE",
       "kind": "guide",
       "characters": 6294,
-      "hash": "5a2e11717de620a4cb0ad7094f25da1a6d2c5bcff18e2669a74b762ba2a32ed9"
+      "hash": "1f0e4ab9f8af65581d69051b3ae7cd8759ce53482b8c653c2e6dd061b22c24f3"
     },
     {
       "path": "docs/apple/technologies/playgroundbluetooth.md",
       "title": "Playground Bluetooth",
       "kind": "guide",
       "characters": 2414,
-      "hash": "400604c3ac2ee857ad288f4f6ddf53dcc01d197d4ab13f38152794067fa5a85a"
+      "hash": "7638ac8acf6d7eebb17d5ab0fbd594258aae1c7e789a2b7abdebb7f833e62b03"
     },
     {
       "path": "docs/apple/technologies/playgroundsupport.md",
       "title": "Playground Support",
       "kind": "guide",
       "characters": 2972,
-      "hash": "78aa436bca3904c4d3a88f00db15d1aa3659454281414c416c5841110a2a9846"
+      "hash": "2952a608f62e139375aafda3caf30ad2682a329bc41c0eda118bbf1542cd0344"
     },
     {
       "path": "docs/apple/technologies/preferencepanes.md",
       "title": "Preference Panes",
       "kind": "guide",
       "characters": 2918,
-      "hash": "894594cf1454d37b93372a4c88b50957f2360973a4260189c2d9226179f24d8b"
+      "hash": "83a6846915cdafa59a7d9296eacef845238de3fb4bca91404405204e885c6e66"
     },
     {
       "path": "docs/apple/technologies/privatecloudcomputesecurityguide.md",
       "title": "Private Cloud Compute Security Guide",
       "kind": "guide",
       "characters": 1454,
-      "hash": "013101a194bc846299efd10537761e0e8017b076925de6af714989ad4e23392c"
+      "hash": "7584564b8751fdc4156aff75ff96a968ab3dba97cd745f82a75833e7d23f80e6"
     },
     {
       "path": "docs/apple/technologies/professional_video_applications.md",
       "title": "Professional Video Applications",
       "kind": "guide",
       "characters": 3649,
-      "hash": "07d6cee69c83c88b707c8d53e6ed8d607206cccebdbfef059b0d4bfeb33f29a2"
+      "hash": "173396b68f9c237aac62c7279f3ac857bcd7d3c83e29825ee16a97f4f421ed0d"
     },
     {
       "path": "docs/apple/technologies/proximityreader.md",
       "title": "ProximityReader",
       "kind": "guide",
       "characters": 6641,
-      "hash": "84bbe4db888caad95c2084f2592e91a13042279b6645524e378b4c86ede89edf"
+      "hash": "910d4853c26b27f86c20127bc5dcd6db3211ea432c552d9fd26c77664b2f8de4"
     },
     {
       "path": "docs/apple/technologies/pushkit.md",
       "title": "PushKit",
       "kind": "guide",
       "characters": 2770,
-      "hash": "609f0de3df5134d886ac8d798995c0d48045973382f41caa1d51ef0c5cf55bad"
+      "hash": "5441d8909510a64dbd1000d13d1867b405005aeb5dfa18a57f726e7acaa23af6"
     },
     {
       "path": "docs/apple/technologies/pushtotalk.md",
       "title": "Push to Talk",
       "kind": "guide",
       "characters": 3523,
-      "hash": "580d2442f4a2965e55ae8d2b3904818f408a0ccb523e6acd419e36804509ebb8"
+      "hash": "2b0a3cfd4e746eea9c51ea3f30d7d772d91ccc4074ad4c636e9b287266584d89"
     },
     {
       "path": "docs/apple/technologies/quartz.md",
       "title": "Quartz",
       "kind": "guide",
       "characters": 2067,
-      "hash": "0d85a8259a91c6521223512964580a9f56d03e957fffb4e23ad9500cf4dad649"
+      "hash": "98230b3496965460d74f97379881855267bcb7abe34f75f8f2b98be952304fd6"
     },
     {
       "path": "docs/apple/technologies/quicklookthumbnailing.md",
       "title": "Quick Look Thumbnailing",
       "kind": "guide",
       "characters": 3030,
-      "hash": "1725b6b10b31f340331fcfc8207a74091992e97c1e178c6fca75660b95e8c604"
+      "hash": "6b2b7137fcc53ffd48ac3184bc64598ce7cf2b8e47983dad514da202e05d09ec"
     },
     {
       "path": "docs/apple/technologies/quicklookui.md",
       "title": "QuickLook UI",
       "kind": "guide",
       "characters": 2611,
-      "hash": "1b6e78497d724158f9f152326967a756aa4031974868716df437f953281eefea"
+      "hash": "41b1ccfaa9bd4003172dacb5482b8f4bf7aa8810a46227fc12e5125cd061f4ae"
     },
     {
       "path": "docs/apple/technologies/quicktime-file-format.md",
       "title": "QuickTime File Format",
       "kind": "guide",
       "characters": 2836,
-      "hash": "759b50c3cc26bfbc43bab406ea476eda5f0fda253dc038b5b0671e3d4bfd7e12"
+      "hash": "1b6997fd9436687d1c4aa5fea6eb7d0c7a2beef3b6af424c9fcf788db62f7a6b"
     },
     {
       "path": "docs/apple/technologies/realitycomposerpro.md",
       "title": "Reality Composer Pro",
       "kind": "guide",
       "characters": 6563,
-      "hash": "ff41bec2c766258bac507fa4c432fd57f228c8d24042ae42d250af5080702f5a"
+      "hash": "d8b960e21d351a61bf1f17dc66a8aadeddbd50784a72530bcd7423a367932cf9"
     },
     {
       "path": "docs/apple/technologies/regexbuilder.md",
       "title": "RegexBuilder",
       "kind": "guide",
       "characters": 3210,
-      "hash": "daa65b46d5828293c90e0b299ea64727365c1e1bf65cf6a6faac5fa233ebe798"
+      "hash": "32b7663a60eb0f0100ca97bb2e511948445926b7d590d0b5421cabed7e5ca37e"
     },
     {
       "path": "docs/apple/technologies/relevancekit.md",
       "title": "RelevanceKit",
       "kind": "guide",
       "characters": 3695,
-      "hash": "9d8ad256ba90988c4a47b083f481b34c505e009b670602ec8018eaa84aa9277a"
+      "hash": "d23bb34bab28dbe8c0c467f12f2fd6707eef46b5b8564c04a1c4fe494d8d40f0"
     },
     {
       "path": "docs/apple/technologies/researchkit.md",
       "title": "ResearchKit",
       "kind": "guide",
       "characters": 1338,
-      "hash": "a6f678fdb9179677be7e42781ff25c601c11bbd4579e24d59bdac71bd5c19e17"
+      "hash": "e88d84ba639e7db2a793d8b401b839b3a7aae6c817023653eff50fc452323482"
     },
     {
       "path": "docs/apple/technologies/retentionmessaging.md",
       "title": "Retention Messaging API",
       "kind": "guide",
       "characters": 6009,
-      "hash": "e5ac3a195c3fe05aa92ed074688ecf557063ef1377595088a0285a49d2e46bd4"
+      "hash": "685141d49952d100bf7f4bae9acdb449bca8abc2c5adf0491ca30ac3e85f9f4b"
     },
     {
       "path": "docs/apple/technologies/rosterapi.md",
       "title": "Roster API",
       "kind": "guide",
       "characters": 3809,
-      "hash": "7ca7564ff765a9b505e01fdcfb7a97e934a5281024567b80e6f52263a4c2a18e"
+      "hash": "c30e2357884fd316f638ae8ad435ac44b82c58180a2b2e91137ff84d9316e26f"
     },
     {
       "path": "docs/apple/technologies/safari-developer-tools.md",
       "title": "Safari Developer Features",
       "kind": "guide",
       "characters": 3618,
-      "hash": "1cacdfe87769c3fb3d7f3031004d1ec711ff4a30b3a7dc63069692a77ce94660"
+      "hash": "91aed7677b1e88d0bacd933652014a9fb5652a037bf1dcf15b81839f05f1994c"
     },
     {
       "path": "docs/apple/technologies/safari-release-notes.md",
       "title": "Safari Release Notes",
       "kind": "guide",
       "characters": 6862,
-      "hash": "fe3e1b5078f01d8902b8a38fe12a6e80eb12006ec3219a0d4b62f5dbab39224a"
+      "hash": "372576d723a0b5dab18d9d7dbf39b1beccb5fba249cea7cf37a9bd12476e06e4"
     },
     {
       "path": "docs/apple/technologies/safariservices__safari-app-extensions.md",
       "title": "Safari app extensions",
       "kind": "guide",
       "characters": 3467,
-      "hash": "6cee61f23706be3422cf500511e1480761b35f66dc06b124b3814adfffe1bc70"
+      "hash": "115a70841c3a61349185e4afcd547294e3ba8adb259d8cad064f4f38334f6667"
     },
     {
       "path": "docs/apple/technologies/safariservices.md",
       "title": "Safari Services",
       "kind": "guide",
       "characters": 5027,
-      "hash": "4e32d59b878e6745aa90db6e88b8d5e51cf1d6c31b05dc6d31a38fe56ffe5061"
+      "hash": "55f642d7ad1d087ad78034965f1b20de1d293f5b8e6f1725e92588a362546268"
     },
     {
       "path": "docs/apple/technologies/safetykit.md",
       "title": "SafetyKit",
       "kind": "guide",
       "characters": 2615,
-      "hash": "a07b6bda9c41ae6b78bc9649bec74fb35d45f2820ef6e375b42908cf2dae356a"
+      "hash": "8101cef2c60a7005b255a33a28b3a22ba8d61a560b0961041b0e2f72d659551d"
     },
     {
       "path": "docs/apple/technologies/samplecode.md",
       "title": "Sample Code Library",
       "kind": "guide",
       "characters": 99334,
-      "hash": "2db7ba6f6484cf28fa413512cf25d4343536da72460a1830db6c180ff0f83a9d"
+      "hash": "10d3c5ea956e0de8550877e39922acb10632236ecdb404201fbfaff3e917fc52"
     },
     {
       "path": "docs/apple/technologies/screencapturekit.md",
       "title": "ScreenCaptureKit",
       "kind": "guide",
       "characters": 5249,
-      "hash": "486cce83e2f02aff0bab5d22963b4a440148fc19a1faa7b207b2ec653f78e080"
+      "hash": "350e8ec86ab32d6ffe9372f98267eb2abe2ad29ddef96f046ac2bde0ac4267d6"
     },
     {
       "path": "docs/apple/technologies/screensaver.md",
       "title": "Screen Saver",
       "kind": "guide",
       "characters": 2136,
-      "hash": "91e2de7fe93e5823563a135ea068b4646086392131a22c4bb8c788a2b75173e8"
+      "hash": "423cee22c93e9a3f8aad35383579c01027fd323daf265b9374a900e169dfb7a0"
     },
     {
       "path": "docs/apple/technologies/screentime.md",
       "title": "Screen Time",
       "kind": "guide",
       "characters": 2026,
-      "hash": "66710e354b6fef3f704861f18ebd264903b9fd247ef7b346ac0fb70315dde6c1"
+      "hash": "4f86441b03f25da7117a1f440f1f8432c6b8d1fb9ac87ee05f3bd05e11a1f918"
     },
     {
       "path": "docs/apple/technologies/scriptingbridge.md",
       "title": "Scripting Bridge",
       "kind": "guide",
       "characters": 1897,
-      "hash": "aadd6610fee9c147c302a6684ba628acdbe592d4048940c93dddc969ab5ee1a5"
+      "hash": "7bdb270d744007fa40f5b47e3f1ad29949513ca8cd31f6a6b56acd10f319cacc"
     },
     {
       "path": "docs/apple/technologies/scsicontrollerdriverkit.md",
       "title": "SCSIControllerDriverKit",
       "kind": "guide",
       "characters": 2371,
-      "hash": "a5c9a8cad5d59359ac75590e473cdacb0c426ed0a174a8f772b7700a508b39c0"
+      "hash": "e1795569daee77d295cd7dbbf9dab2bf37fc2b0546dd2777dcc516a4eb1d64b1"
     },
     {
       "path": "docs/apple/technologies/scsiperipheralsdriverkit.md",
       "title": "SCSIPeripheralsDriverKit",
       "kind": "guide",
       "characters": 2408,
-      "hash": "02122d5ca77b6936ac8bcc3de9993cadfd644454d36310390a2b41b343b93371"
+      "hash": "65c9bfa9bcefa46f12c891fcf73396b00647a46fa04ce07c843a50984c1563a8"
     },
     {
       "path": "docs/apple/technologies/secureelementcredential.md",
       "title": "SecureElementCredential",
       "kind": "guide",
       "characters": 2430,
-      "hash": "fd39cf88ec4a7825dfdaafef380e38e4047f8ee4285fe2950a1f31aeaa4a9ff5"
+      "hash": "e23006c1c8d199a4a7efdfd506e3a3aef59eee3e73a59f0a49d708aee6e523b2"
     },
     {
       "path": "docs/apple/technologies/securityfoundation.md",
       "title": "Security Foundation",
       "kind": "guide",
       "characters": 1621,
-      "hash": "491f3d148fbb38b28f49cf0046b54c7ede5bf42bb67aed7c2907a2fe88260767"
+      "hash": "43328d94cf30f7de5159563372b59718dd2c3887823e2dd17a61f948c612eefb"
     },
     {
       "path": "docs/apple/technologies/securityinterface.md",
       "title": "Security Interface",
       "kind": "guide",
       "characters": 3225,
-      "hash": "e3604e46473ecbfedeb8d6504dbefce333b2867e2f2b713ab163623c24893212"
+      "hash": "4ce3bfa032f64d4ca69fbe0c2a9a9f170992cbedc57d6d9da07e76365b765dfa"
     },
     {
       "path": "docs/apple/technologies/sensitivecontentanalysis.md",
       "title": "Sensitive Content Analysis",
       "kind": "guide",
       "characters": 2816,
-      "hash": "5dd39cf7fbc0ea1c0988ccfe7fecf305607f2d978760578a053a84f9b267aa48"
+      "hash": "8611e5841b5e8a44a3c73800523817a7c1d3ed5a212b76aadab07be9199150ab"
     },
     {
       "path": "docs/apple/technologies/serialdriverkit.md",
       "title": "SerialDriverKit",
       "kind": "guide",
       "characters": 3459,
-      "hash": "33e07d8043a35dcc20d2337961eda184a57c63d347c5626bec608e424abf35ff"
+      "hash": "20d91443c1648607de8daa04038e801beca20fbeff800e50ac4adad2c8f69702"
     },
     {
       "path": "docs/apple/technologies/servicemanagement.md",
       "title": "Service Management",
       "kind": "guide",
       "characters": 3022,
-      "hash": "63939145b0a2270a065e8717f5edaec375de4cf33f55115c7e7a2515925dd550"
+      "hash": "b2ce668de85dea52208aa1887e424d75bf2487907f6cd8fe188519711014ddf8"
     },
     {
       "path": "docs/apple/technologies/servicesaccountlinking.md",
       "title": "ServicesAccountLinking",
       "kind": "guide",
       "characters": 2054,
-      "hash": "335aa7b17a3a8ad26e908930891a0d60fb54619cf8cf32170deefa8df4a0070b"
+      "hash": "77528ca8723583a7f6ffd963bf93177c14240b8caf3aa851e51cc9d1a9acdca5"
     },
     {
       "path": "docs/apple/technologies/shadergraph.md",
       "title": "ShaderGraph",
       "kind": "guide",
       "characters": 2879,
-      "hash": "0ceb66d06c47d1f944aab643fe264e5ddf801556cf8ea967c53b32de1f606479"
+      "hash": "2e225b694decdeffe57c514b8370e0b93fd9e2fa71ea24e6aa8539833c2e882b"
     },
     {
       "path": "docs/apple/technologies/sharedwithyou.md",
       "title": "Shared with You",
       "kind": "guide",
       "characters": 2810,
-      "hash": "3cc7c1635722ac442279515f5cac0896b0e7327a38d5669aa93e8c20bbdf9ba4"
+      "hash": "3a84560a6a59370e525c0f613f1ad89c286f306088aeaa9152aa4acf2f73fdbf"
     },
     {
       "path": "docs/apple/technologies/signinwithapple.md",
       "title": "Sign in with Apple",
       "kind": "guide",
       "characters": 2901,
-      "hash": "9914754c50324232aac013d666cadefea9d4ccb7e2c5a0beff5630e9f6a0bc52"
+      "hash": "8d0956758616c554e20fb54ca7f1440a01af14ba0173ee50767f506805450a42"
     },
     {
       "path": "docs/apple/technologies/sirievaluations.md",
       "title": "Siri Evaluations",
       "kind": "guide",
       "characters": 2965,
-      "hash": "9532187db131694bfbe66c022923e757da17d7bf25eade4b73e12a59b1dab482"
+      "hash": "2c9c38d3c681a7a68076d1be2e8d1585823bd91bf527d5a257d4d3dd7e25a337"
     },
     {
       "path": "docs/apple/technologies/sirieventsuggestionsmarkup.md",
       "title": "Siri Event Suggestions Markup",
       "kind": "guide",
       "characters": 3977,
-      "hash": "4198ea6fab650491435d04dcfe352b73d49df9c9fa7ca3e8089a33ba492a7b90"
+      "hash": "3000f5b5ba33c7fd2275be9253e1d675fadfa29b79603087871ad9766095ae58"
     },
     {
       "path": "docs/apple/technologies/sirikit.md",
       "title": "SiriKit",
       "kind": "guide",
       "characters": 6290,
-      "hash": "6cee151866c76cd1e8a1eb71d6577af0fab9cdd3a93e3abd88f3436a08f7e638"
+      "hash": "1b3a2bef07e371f594401a278e6fe8b33b2fc5411a4f344bbbcf381d32c4cca3"
     },
     {
       "path": "docs/apple/technologies/sirikitcloudmedia.md",
       "title": "SiriKit Cloud Media",
       "kind": "guide",
       "characters": 5742,
-      "hash": "6a570e600c3c77f6abd09b8177204a99b6e456ccdaabef7c7035d7c699038781"
+      "hash": "fd715c13414baf8e57bf4c56a70105bd3154d4490d157047797ec3ff03e7a782"
     },
     {
       "path": "docs/apple/technologies/skadnetworkforwebads.md",
       "title": "SKAdNetwork for Web Ads",
       "kind": "guide",
       "characters": 2367,
-      "hash": "c241676bc54518c3d5ca799b5f3d23ba8381f42b70499af0bd8e25b03c854680"
+      "hash": "cb92dd76f20615b552f82f7e351c44e1d1843893047ab9ef0ec633f6a74f636c"
     },
     {
       "path": "docs/apple/technologies/snapshots.md",
       "title": "Maps Web Snapshots",
       "kind": "guide",
       "characters": 2054,
-      "hash": "3d9f774815cd62666e527d3d26572a879920700baa52765af3317cb5681ce477"
+      "hash": "fbbc9a15798c6afbbadc71929b67b0867b948290894bf3f3002c6827508596dc"
     },
     {
       "path": "docs/apple/technologies/social.md",
       "title": "Social",
       "kind": "guide",
       "characters": 1874,
-      "hash": "1bd22cb1823f11936e26d74263cfa424663fbe7d9dc33fe92200c2c5b42a7915"
+      "hash": "f7018c26343f6f5bd537fba6aa7f66360f29d0b34515c8dae6876de4fef79b54"
     },
     {
       "path": "docs/apple/technologies/spatial.md",
       "title": "Spatial",
       "kind": "guide",
       "characters": 7272,
-      "hash": "040c2693b829477fe9777e7dc8ea3ec23628eb12f60217b0ed7f0d82c9eed68b"
+      "hash": "b1041e85947894e9355dcc7bbee7e977ddd8b89369cba5fbad37239f87e6dc55"
     },
     {
       "path": "docs/apple/technologies/spatialpreview.md",
       "title": "Spatial Preview",
       "kind": "guide",
       "characters": 3210,
-      "hash": "dfb6aab6a676c91d9fb5153646cc96884de80df48cf5ce98fe0be81e8c7406af"
+      "hash": "d15483ba1ab7bf6edad2a1d0cf9a2d1760df2ac3c43ffab4066132d85f871827"
     },
     {
       "path": "docs/apple/technologies/statereporting.md",
       "title": "StateReporting",
       "kind": "guide",
       "characters": 2490,
-      "hash": "fdeddba31e038a5de321a686630e32aad4db1d2ea57480fbca8c81b2580889dc"
+      "hash": "daabb920ec379a7b376e67ace5ec0a1b882cdd61153ae8b9b411b1dcc2ee9531"
     },
     {
       "path": "docs/apple/technologies/storekittest.md",
       "title": "StoreKit Test",
       "kind": "guide",
       "characters": 4475,
-      "hash": "3a5177899725a4615c36f06602d1f0ba8ecb0930d03930b0f7375c632b7519a0"
+      "hash": "7a078e90314dcc0df47cedd3f3ef459ff570fdf2d99d15b42b5beac40370ec21"
     },
     {
       "path": "docs/apple/technologies/suggestedactions.md",
       "title": "Suggested Actions",
       "kind": "guide",
       "characters": 1889,
-      "hash": "6e6362f4f7a297b7a6d4cdc0c81d07a9831f6c4e02ccef73899473b37a980ecd"
+      "hash": "5dc69a955c5fb1134011fad7c968a78dccddd366d773d490ae25f1ec5b2754c3"
     },
     {
       "path": "docs/apple/technologies/swift-playgrounds.md",
       "title": "Swift Playgrounds",
       "kind": "guide",
       "characters": 2696,
-      "hash": "cadb118c914df5d346603e3f02cd5c022a9a7e7344b67bdc1035ee2fb7e06e15"
+      "hash": "3e950810b5120f205ad63f8d785b27b202aaa02148e6392103b17f730962e509"
     },
     {
       "path": "docs/apple/technologies/swift.md",
       "title": "Swift",
       "kind": "guide",
       "characters": 4430,
-      "hash": "74a760b42ac51a7cb8ed9c5244b8ff178bff813f6996ba5195430d67f5e393fe"
+      "hash": "6d68214888f590b83d64a8a1b3ffced8125065cee796c3481e0c958cdcd9c84f"
     },
     {
       "path": "docs/apple/technologies/symbols.md",
       "title": "Symbols",
       "kind": "guide",
       "characters": 4249,
-      "hash": "8b7a2babe16a0cb2fc75d9856bdc99fdf69d6ef3eaf69d217168aea2b1c48454"
+      "hash": "2bff5512a1bf169ba2655928ac82761abb536e88652c565de66d2172d95f0e8f"
     },
     {
       "path": "docs/apple/technologies/synchronization.md",
       "title": "Synchronization",
       "kind": "guide",
       "characters": 2684,
-      "hash": "8cd82c7ddea641a5fc66330ab2e3d968499dc92939663ec81ac1e9f06d8709b0"
+      "hash": "d90bb5d2b484337ad9be88f99745c794584943ffa568dc65273c80ecc3b9cfef"
     },
     {
       "path": "docs/apple/technologies/system.md",
       "title": "System",
       "kind": "guide",
       "characters": 3062,
-      "hash": "0f37f16880cb33e0d044db0ef83a54e657eeab9e77358e9acaac6465e3f28c15"
+      "hash": "74771083668b2a134a49927d6676b869e31bcc913052c23055175a3af1fee42f"
     },
     {
       "path": "docs/apple/technologies/systemconfiguration.md",
       "title": "System Configuration",
       "kind": "guide",
       "characters": 3819,
-      "hash": "ad03bc62490bca80bbe4681979451cc2544bb9171aa516ea8e5b43c35d7ad0ee"
+      "hash": "0824a4483764ea76dde88173df93b453cb1075c0979f988e41dbd839de2288f7"
     },
     {
       "path": "docs/apple/technologies/systemextensions.md",
       "title": "System Extensions",
       "kind": "guide",
       "characters": 3705,
-      "hash": "21bb2dfe29f10269619ac6371bbba8fad81d65c74ea78cffcc079b955fdfd204"
+      "hash": "3bb42eeaf54f0932845187f319c1255a0db405bc0e3f3420fa2e9825b428e52e"
     },
     {
       "path": "docs/apple/technologies/tabletopkit.md",
       "title": "TabletopKit",
       "kind": "guide",
       "characters": 7008,
-      "hash": "b847993f380a9a4429459d2134dfae2fe2dec0e255e3bdffe150a36131da8b16"
+      "hash": "6a15fdee00721f01f9b729837ee85f390555a39c6de15dcc99c20058fc66169a"
     },
     {
       "path": "docs/apple/technologies/tabulardata.md",
       "title": "Tabular Data",
       "kind": "guide",
       "characters": 3926,
-      "hash": "2aa725cf2b36d0f2e0604394ce89d84ee885c2fabaeae9295da826eb7342264e"
+      "hash": "9bc6598408f68498cc12a537c2f373506d2f4fbc9dcd869b3b45a6aa2e27d527"
     },
     {
       "path": "docs/apple/technologies/technologyoverviews.md",
       "title": "Technology Overviews",
       "kind": "guide",
       "characters": 2477,
-      "hash": "f51161836ae5e26d0d332618f036b4e038ac22f509f49c7629a061cafa7c6712"
+      "hash": "5a7223d27ba5f0a17ae5807037b1c3f40fec2ccc47a5ec7c22f06580fe59bc25"
     },
     {
       "path": "docs/apple/technologies/technotes.md",
       "title": "Technotes",
       "kind": "guide",
       "characters": 14928,
-      "hash": "6c930655982db3e89b740e0db9127c8b12ec347600d0409665e5b94c75824ea3"
+      "hash": "7b14a874ae275c71241bc622cfaaab67e13ed1fa1b3f5492203a63f1ec4856de"
     },
     {
       "path": "docs/apple/technologies/telephonymessagingkit.md",
       "title": "TelephonyMessagingKit",
       "kind": "guide",
       "characters": 2137,
-      "hash": "d25476f3763f144a23858d40598a70ff7fcd9826c3d43e0cd1a3991bdb8231ef"
+      "hash": "ba3e7acbbd1e590d7906102d2d66aae316f3ae5aba2964c605db7b54f4ddfb91"
     },
     {
       "path": "docs/apple/technologies/testing.md",
       "title": "Swift Testing",
       "kind": "guide",
       "characters": 3401,
-      "hash": "9d91022311ea6d4cbef97ce0a88db77a8ff86dd70474c36a5e328262ea7a035e"
+      "hash": "8955ae7d0a1beeb8d5ef41b9df3d23ba4483d07217d27dba1b486c3e5c693d0b"
     },
     {
       "path": "docs/apple/technologies/threadnetwork.md",
       "title": "Thread Network",
       "kind": "guide",
       "characters": 2528,
-      "hash": "8b219fd656573682c3bae3bb7b9cc060f9bfd73c41fac995c10ebe542579e713"
+      "hash": "00c18a4e1998f9f1d7054e195f4e450d705aa494768163dadeaae1ae3d3fc49f"
     },
     {
       "path": "docs/apple/technologies/touchcontroller.md",
       "title": "Touch Controller",
       "kind": "guide",
       "characters": 2984,
-      "hash": "2d24192211949e92f8a9984879f4d014bc062807b520cb98707129aacbf3308a"
+      "hash": "226b89b96c1a00888cc54bc9a0a9f7f9b4b1e129bc03d5561fe6a523900064ca"
     },
     {
       "path": "docs/apple/technologies/translationuiprovider.md",
       "title": "TranslationUIProvider",
       "kind": "guide",
       "characters": 2498,
-      "hash": "39b3cbb4e4b2af27d8abe6b18996453499dce84abd4594e7be1604cacd90ae59"
+      "hash": "54d080d92e4ec3682ac35f969b3721b177b5fa53d758b39b9e49770dc48b2942"
     },
     {
       "path": "docs/apple/technologies/trustinsights.md",
       "title": "Trust Insights",
       "kind": "guide",
       "characters": 3333,
-      "hash": "eee463d70adfb18d8ac66ceddb7e34efdb38ce7a8426ca3bd7ea89fa7429ce52"
+      "hash": "4d4018b0e20675949e269b066cf951f3096f3ec94dfd3bbadf0fe5fb44d611b6"
     },
     {
       "path": "docs/apple/technologies/tvml.md",
       "title": "TVML",
       "kind": "guide",
       "characters": 6338,
-      "hash": "e818ade78fd02739fcbde13b2c39fbf4ae21f7d2f52cebec156e2cc5b117a623"
+      "hash": "1d4290a5360274f5c6b51cf0fecc0d0c3c019f35cb024174ef1239b571c2b23c"
     },
     {
       "path": "docs/apple/technologies/tvmljs.md",
       "title": "TVMLKit JS",
       "kind": "guide",
       "characters": 4825,
-      "hash": "8670c0bceddfef0723d8912fcc15d9e908ccb148cceb647e6046aeed6d977a05"
+      "hash": "ef731d5d10282a9e4a91bef346b792c4e21927e0013f89ca3a2f3f7ca87074e7"
     },
     {
       "path": "docs/apple/technologies/tvmlkit.md",
       "title": "TVMLKit",
       "kind": "guide",
       "characters": 4094,
-      "hash": "701f3d02a28335cb6724aed97adc3015c6981f9b5f7397d29a5f189f69f3efca"
+      "hash": "4d9061038e0ad786d660e917e957ebc6393b4b5854b5ec854e1e128517b76e70"
     },
     {
       "path": "docs/apple/technologies/tvos-release-notes.md",
       "title": "tvOS Release Notes",
       "kind": "guide",
       "characters": 8078,
-      "hash": "9bc96736090368e1f9ce929a58c14becf255718d9212220bd4d50ebc7466ecd0"
+      "hash": "02eefb4ff2d4d880d8a214a5b96dcdb1aa738b14f62ef1fe81fcde514c1c3c24"
     },
     {
       "path": "docs/apple/technologies/tvservices.md",
       "title": "TV Services",
       "kind": "guide",
       "characters": 3917,
-      "hash": "3507e74eb58b729b3d9a39e6c9c1614413f901d851d0806d0a4d7878b5a8791f"
+      "hash": "8f7d451696e64a749c905c47351af017c62f0d6329b3c327eef29912ed8fb1b5"
     },
     {
       "path": "docs/apple/technologies/tvuikit.md",
       "title": "TVUIKit",
       "kind": "guide",
       "characters": 3151,
-      "hash": "7e5c2cd4b7979f6b6f679af1a0312b52883728904e559f4410064057c8a14527"
+      "hash": "fbf6affd7064e6827d5c1072ab3fd9c0732c1e1ee2fc396a5c063996cd15f748"
     },
     {
       "path": "docs/apple/technologies/uikit__mac-catalyst.md",
       "title": "Mac Catalyst",
       "kind": "guide",
       "characters": 4399,
-      "hash": "558989a1b2f50e23931dfc557c4f6bc4dc0d652ee676e1a232e3eac6f0ece7e6"
+      "hash": "1226f355aef9ba9c97640b23d4e4fcda4a0987c7a74cb202e9f4e38ea50fc654"
     },
     {
       "path": "docs/apple/technologies/updates.md",
       "title": "Updates",
       "kind": "guide",
       "characters": 9701,
-      "hash": "5a8a0c2625dabaf23564ddde14e27365b6bc29c1c87557e7ecc2fed2a4a3d024"
+      "hash": "41df52e61076cd40502e7129bcac06e3e4addf0ec5c92ffe015edc3f2e90a344"
     },
     {
       "path": "docs/apple/technologies/usbdriverkit.md",
       "title": "USBDriverKit",
       "kind": "guide",
       "characters": 7835,
-      "hash": "77a177bce7016e110776d7fd6d41f9b2dda99ef2d89d5b7918467c347c6bcec5"
+      "hash": "42c55bedb5010791bf29834655eb87a90c905b05fcf753b2a73cd20264090439"
     },
     {
       "path": "docs/apple/technologies/usbserialdriverkit.md",
       "title": "USBSerialDriverKit",
       "kind": "guide",
       "characters": 1861,
-      "hash": "1e3aa5d8143657fa104bf0ca398ad5c54c146cbbefb43842500e7b43f5e218fe"
+      "hash": "93de0058f14626ad3a1f13706e564457b5c38527e74ae4542ee26fea6e2345c4"
     },
     {
       "path": "docs/apple/technologies/usd.md",
       "title": "USD",
       "kind": "guide",
       "characters": 2026,
-      "hash": "b33830782f9d5479d8825399157ac11fa88b74223d72a6f041c0485c0606c2a6"
+      "hash": "13963c8805e9bd81c0609bdcd5c372f247814919729e50046a1ff7114a9a8be0"
     },
     {
       "path": "docs/apple/technologies/usdkit.md",
       "title": "USDKit",
       "kind": "guide",
       "characters": 2575,
-      "hash": "873e9db422d14ec2194047cdc36872273bf71e0e16f2e2b3249cf8b47fec8226"
+      "hash": "4b85f28977bfecf4021fc531d8b60a0033db3a2b364f38f5647060e9b6ab7e49"
     },
     {
       "path": "docs/apple/technologies/usernotificationsui.md",
       "title": "User Notifications UI",
       "kind": "guide",
       "characters": 1921,
-      "hash": "f632dca6804115d8177f751402b2c75623a0ae1b4aea02da00a489060ec373a0"
+      "hash": "3fc875a95c80c69f2f9238ec004a870ff5d5945260dc9bd72c192a7e81b56b98"
     },
     {
       "path": "docs/apple/technologies/videodriverkit.md",
       "title": "VideoDriverKit",
       "kind": "guide",
       "characters": 3601,
-      "hash": "d7f5b2d9c9e58c0405291b658e7f2169eddf2361705bf2c9946ec5020264b905"
+      "hash": "03f7f290a432f638864f69d15b76a328c89dfaebccedb9789b4a83a625960125"
     },
     {
       "path": "docs/apple/technologies/videosubscriberaccount.md",
       "title": "Video Subscriber Account",
       "kind": "guide",
       "characters": 3698,
-      "hash": "e57cf36a5c06826a9a3d91d05062d9dec266af15fe2fab6e9d1204f19fbf7c48"
+      "hash": "2c4c6d31215ea7c168ee8661a6c30069c9f90a2c69765da8940c9b7c98eb699d"
     },
     {
       "path": "docs/apple/technologies/videotoolbox.md",
       "title": "Video Toolbox",
       "kind": "guide",
       "characters": 6197,
-      "hash": "40511257758918155e4f68ec810b63999815b3a9e8b4728b9f408d5fd0f0d4f3"
+      "hash": "8e2395d3879163b68618bf5078dc0ab9a9a1fe3a61b05c4f482f18fabfe3d1de"
     },
     {
       "path": "docs/apple/technologies/virtualization.md",
       "title": "Virtualization",
       "kind": "guide",
       "characters": 5103,
-      "hash": "8f20ef4d87a1f5089437228d08b1d3bc5f02361154ada070dad8e1eb16cbc784"
+      "hash": "595fe3b3b81c55fc0483d4db2194ab385d69078d65cd86909819f37e06db72e0"
     },
     {
       "path": "docs/apple/technologies/visionentitlementservices.md",
       "title": "VisionEntitlementServices",
       "kind": "guide",
       "characters": 2256,
-      "hash": "9b63d280c5bc6e4323808cd29d0bb211256adc008437be0b4ae498a4cd423e85"
+      "hash": "df1c078eb58b0b87b00196e3979f612c7f9862921e6d0972ed17468a7786af5f"
     },
     {
       "path": "docs/apple/technologies/visionos-release-notes.md",
       "title": "visionOS Release Notes",
       "kind": "guide",
       "characters": 4019,
-      "hash": "ef6d87874a7e959252d6f8ea370c8865faa30cd701c32c991b42357129b30084"
+      "hash": "33b8b39aa74f7f35044579c1cf800e383b8d259d2a9ee639be8b1c401e0cc612"
     },
     {
       "path": "docs/apple/technologies/visualintelligence.md",
       "title": "Visual Intelligence",
       "kind": "guide",
       "characters": 2479,
-      "hash": "b86c465a6b23a343e7e10646e102062025938133c08b66ee0708c79c56672e79"
+      "hash": "45e7a00e22832fe7b4cbe016fd3da2ecb2ad9f33b8a5c866373d0e11543996f7"
     },
     {
       "path": "docs/apple/technologies/vmnet.md",
       "title": "vmnet",
       "kind": "guide",
       "characters": 6821,
-      "hash": "c4f7bb7a515ecce361b55312ad581edaf8a4b3d5b7cb91f593a15a80380ec927"
+      "hash": "9631cda4bef73f3b1df89e1d9d5ada8e61c3bd3a154421b014971e7bf06af598"
     },
     {
       "path": "docs/apple/technologies/walletpasses.md",
       "title": "Wallet Passes",
       "kind": "guide",
       "characters": 5549,
-      "hash": "62e11300d4d77c6548c94732084651b428a3c8ac296216dd9b26500827e25861"
+      "hash": "c5ac38057534f37b6423ae852bb9f3b4130dec4b5d7383bb1fefb5d80a2e07c6"
     },
     {
       "path": "docs/apple/technologies/watchconnectivity.md",
       "title": "Watch Connectivity",
       "kind": "guide",
       "characters": 2301,
-      "hash": "c9615764a467496525557662952e91d2a57c3bdd13e5c8e5a2b1e6f3ff6dd870"
+      "hash": "dfd84e84e9affc9dc207a8278cd28286532da0c75271defe06f614a434154deb"
     },
     {
       "path": "docs/apple/technologies/watchkit.md",
       "title": "WatchKit",
       "kind": "guide",
       "characters": 3295,
-      "hash": "2200f09509f9d1f28f9010f08d6d265e30638b2055e5f28820f7caf18e2017f4"
+      "hash": "75f420b0c511fc56ebba479cfa36a7976512b2e414a620893ab95690cf24f602"
     },
     {
       "path": "docs/apple/technologies/watchos-apps.md",
       "title": "watchOS apps",
       "kind": "guide",
       "characters": 6355,
-      "hash": "46067d7dd19c70a61611061b118c73b03a70a84767ab5c9872db9d6835febd53"
+      "hash": "56404c7fe41425da99ef3d0e241c19ad78e40427bd39f64d4e55252de57d020d"
     },
     {
       "path": "docs/apple/technologies/watchos-release-notes.md",
       "title": "watchOS Release Notes",
       "kind": "guide",
       "characters": 8299,
-      "hash": "6d4c3d8a0660b3ef63d744d4995ce6ff2fef2ee35e58a21211eeb71b5fa42030"
+      "hash": "500ddff462f1f9c8f0661f9733374c5477609960726866c7d5cc3785639cf847"
     },
     {
       "path": "docs/apple/technologies/weatherkitrestapi.md",
       "title": "WeatherKit REST API",
       "kind": "guide",
       "characters": 5206,
-      "hash": "e21f3a360fed62ebfcbe4ccb39a4dbad4d6ec3b57ff4b84c7ec7f1e2e213d741"
+      "hash": "31261d30d05d975a5e8d5e3a0dd428b65f9ddebe3e804eb483036d3448fe849b"
     },
     {
       "path": "docs/apple/technologies/webkitjs.md",
       "title": "WebKit JS",
       "kind": "guide",
       "characters": 54812,
-      "hash": "d783a0dbf0f93026ba5fb72787736e66dd3a1bd86a550f4ddf40763d23c3e43c"
+      "hash": "bede86489e89fbcfb49957eed7c628cb2161a873c8d1bd228a8a86b296b1fd9f"
     },
     {
       "path": "docs/apple/technologies/wifiaware.md",
       "title": "Wi-Fi Aware",
       "kind": "guide",
       "characters": 5180,
-      "hash": "778a673d3d6fab7e5f60810da5cb383d24f15245154faf915af01b1a9e69febc"
+      "hash": "31f64722eb0a9cbbf4fc242f0838bedcd804bdc39a2e311b128ba46310051d72"
     },
     {
       "path": "docs/apple/technologies/wifiinfrastructure.md",
       "title": "Wi-Fi Infrastructure",
       "kind": "guide",
       "characters": 2635,
-      "hash": "274f5c23bdbe91e668a35cbc35828d362b53f0b106aa2ace67833dacbf32d1d2"
+      "hash": "1a2c94e10d47b055fa7ad57980adadcb56a991cbc0c006e80e10d769fb107eec"
     },
     {
       "path": "docs/apple/technologies/wirelessinsights.md",
       "title": "WirelessInsights",
       "kind": "guide",
       "characters": 1804,
-      "hash": "6599e4421465a747fbb36d19ddeea04b12543f2e7b1c3d5ce1ae9d3456779dd3"
+      "hash": "7d5b8f28e2cb8ccc3ec3f4a28649b291e1f874ec2aeb4a364a4309a7db305fda"
     },
     {
       "path": "docs/apple/technologies/workoutkit.md",
       "title": "WorkoutKit",
       "kind": "guide",
       "characters": 2901,
-      "hash": "78531608974854cc3bccf45058578878fb530b022e2509a1f6f3e3193891862e"
+      "hash": "74c1bfafe3cb9e3735a8d204e37e5ed8d844ec87ba3d21d8aeb17915f4de50c7"
     },
     {
       "path": "docs/apple/technologies/xcode__swift-packages.md",
       "title": "Swift packages",
       "kind": "guide",
       "characters": 3165,
-      "hash": "23e69110879aaf0115cd8b91221a6aa09b86f6ba48fe35981bba8b9fd8dc6155"
+      "hash": "574b76a4b03b8e7849e146f75ed52dda8a1f05c306041576256b1f2e8666b822"
     },
     {
       "path": "docs/apple/technologies/xcode__xcode-cloud.md",
       "title": "Xcode Cloud",
       "kind": "guide",
       "characters": 5805,
-      "hash": "c7dd7e3e1b12abc22bb4dbadacd92d915d1c8302de3a7449e941310271c48334"
+      "hash": "b12195698fa4b45ee756b6d491d447c162de9655b000e3e04650bbe73a6be734"
     },
     {
       "path": "docs/apple/technologies/xcode-release-notes.md",
       "title": "Xcode Release Notes",
       "kind": "guide",
       "characters": 8738,
-      "hash": "c6a33160a0571620b7c65f700126a04821f5ff213199825c206f3239b5222b4b"
+      "hash": "32b3f308c9e7d9292b9bfae988fd59afb7426445ba10aa55e11271763fbab1f3"
     },
     {
       "path": "docs/apple/technologies/xcode.md",
       "title": "Xcode",
       "kind": "guide",
       "characters": 3981,
-      "hash": "1d9bfbed03cb55053bb6ad993b585ee0c7f9d19c6e74e44ad50e588e7a18e4c6"
+      "hash": "5a3453f210e0c95bf6d243099b3290e47833493361a94813128075cbb23de04c"
     },
     {
       "path": "docs/apple/technologies/xcodekit.md",
       "title": "XcodeKit",
       "kind": "guide",
       "characters": 2486,
-      "hash": "9b25eae4536797c3127ed312171d5a1123a40fc26e25aa5918c847469e77b188"
+      "hash": "d0aaad1be6ef578a86c6b3b4f855d7b07187ad4e12abda8fc3d0746c384a9ec6"
     },
     {
       "path": "docs/apple/technologies/xcselect.md",
       "title": "xcselect",
       "kind": "guide",
       "characters": 1597,
-      "hash": "9a5a81b96e1b866c1ac5abbe98b9564256af3fb572dd559688e0a525652bef28"
+      "hash": "b5d9fe18a7b4fc437e39d0d6c1829ab76e6b628eefa34e91ebe880c0cd8bc8c8"
     },
     {
       "path": "docs/apple/technologies/xctest.md",
       "title": "XCTest",
       "kind": "guide",
       "characters": 3699,
-      "hash": "a23588b75feac61c717dbe6ceb2ca9ec1918f6b879b0607505d4374bc8b0d95e"
+      "hash": "b797c596ea4655ce19daa4ceed6429239d3692487065d7fc9c628343c79d56f8"
     },
     {
       "path": "docs/apple/technologies/xpc.md",
       "title": "XPC",
       "kind": "guide",
       "characters": 3017,
-      "hash": "00e9459e77f11a60a6e5b2e83d531ac9383e589a7b4003d353944b1238522d94"
+      "hash": "e37e4687429d1a099f97c76bcc42a1eec28e4f2eeb24ecfe10330f445e5ace3e"
     },
     {
       "path": "docs/apple/technology-workflow.md",
@@ -2470,14 +2470,14 @@
       "title": "Apple Updates and Release Notes",
       "kind": "guide",
       "characters": 11108,
-      "hash": "2e0ca1bd02ab8e5b0153a3d3d67c21408f92c109bfbb441009564717414e8800"
+      "hash": "4d967f9b6013f6c537c62a6ddb794897106c75434de685c7f9e193f37be8e459"
     },
     {
       "path": "docs/apple/xcode-plugin-inventory.json",
       "title": "xcode-plugin-inventory.json",
       "kind": "source",
       "characters": 19565,
-      "hash": "1e0a59f60f1c510362e549742bcb7b7ddd211d9865b9b535eaf3ea02ea5cc48d"
+      "hash": "eb8bec22ffefaecd2827cd5df2ee525c40c4b8dc6d1bb3b200df4ae78c4d5679"
     },
     {
       "path": "docs/architecture/universal-app-engine.md",

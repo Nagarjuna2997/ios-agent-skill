@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-18",
+  "checkedAt": "2026-11-30",
   "source": "https://developer.apple.com/tutorials/data/documentation/technologies.json",
   "directoryURL": "https://developer.apple.com/documentation/technologies",
   "sourceCount": 409,
@@ -44411,7 +44411,7 @@
           "title": "iOS & iPadOS 27",
           "links": [
             {
-              "title": "iOS & iPadOS 27.3 Beta 2 Release Notes",
+              "title": "iOS & iPadOS 27.3 Beta 3 Release Notes",
               "url": "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_3-release-notes",
               "deprecated": false,
               "beta": false
@@ -47533,7 +47533,7 @@
           "title": "macOS 27",
           "links": [
             {
-              "title": "macOS 27.3 Golden Gate Beta 2 Release Notes",
+              "title": "macOS 27.3 Golden Gate Beta 3 Release Notes",
               "url": "https://developer.apple.com/documentation/macos-release-notes/macos-27_3-release-notes",
               "deprecated": false,
               "beta": false
@@ -84786,7 +84786,7 @@
           "title": "tvOS 27",
           "links": [
             {
-              "title": "tvOS 27.3 Beta 2 Release Notes",
+              "title": "tvOS 27.3 Beta 3 Release Notes",
               "url": "https://developer.apple.com/documentation/tvos-release-notes/tvos-27_3-release-notes",
               "deprecated": false,
               "beta": false
@@ -89669,7 +89669,7 @@
           "title": "visionOS 27",
           "links": [
             {
-              "title": "visionOS 27.3 Beta 2 Release Notes",
+              "title": "visionOS 27.3 Beta 3 Release Notes",
               "url": "https://developer.apple.com/documentation/visionos-release-notes/visionos-27_3-release-notes",
               "deprecated": false,
               "beta": false
@@ -91201,7 +91201,7 @@
           "title": "watchOS 27",
           "links": [
             {
-              "title": "watchOS 27.3 Beta 2 Release Notes",
+              "title": "watchOS 27.3 Beta 3 Release Notes",
               "url": "https://developer.apple.com/documentation/watchos-release-notes/watchos-27_3-release-notes",
               "deprecated": false,
               "beta": false
