@@ -1,4 +1,6 @@
 # iOS Agent MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nagarjuna2997-ios-agent-skill-5617d495/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nagarjuna2997-ios-agent-skill-5617d495)
+
 
 [Explore the website](https://nagarjuna2997.github.io/ios-agent-skill/) · [Choose your AI and install](https://nagarjuna2997.github.io/ios-agent-skill/install.html)
 
